@@ -55,7 +55,8 @@ th.rh{white-space:nowrap;width:1%;font-size:14px}
 .dv{display:block;font-family:var(--font-deva);font-size:20px}
 .ia{display:block;font-size:14px}
 .dvi{font-family:var(--font-deva);font-size:18px}
-td.csame{background:#fde4ef} td.merged{vertical-align:middle} td.cdiff{padding:4px} .cm,.cn{padding:4px 6px;border-radius:6px;margin:2px 0} .cm{background:#fff1b8} .cn{background:#d9f2dc}
+td.csame{background:#fde4ef} td.merged{vertical-align:middle}
+table.endt td,table.endt th{text-align:center;vertical-align:middle;font-size:17px} table.endt td{font-weight:600} table.endt td.mg{background:var(--sh-bg);color:var(--sh-fg)} table.endt td.nc,table.endt th.nh{background:var(--neu-bg);color:var(--neu-fg)} table.endt td.same{font-weight:400;color:var(--muted);font-size:14px} td.cdiff{padding:4px} .cm,.cn{padding:4px 6px;border-radius:6px;margin:2px 0} .cm{background:#fff1b8} .cn{background:#d9f2dc}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) td.csame{background:rgba(236,72,153,.22)} :root:not([data-theme="light"]) .cm{background:rgba(234,179,8,.25)} :root:not([data-theme="light"]) .cn{background:rgba(34,197,94,.22)}}
 :root[data-theme="dark"] td.csame{background:rgba(236,72,153,.22)} :root[data-theme="dark"] .cm{background:rgba(234,179,8,.25)} :root[data-theme="dark"] .cn{background:rgba(34,197,94,.22)}
 
@@ -241,6 +242,21 @@ function play(){stop=false;ss.cancel();var reps=+document.getElementById('ttsRep
  next();}
 document.getElementById('ttsPlay').onclick=play;document.getElementById('ttsStop').onclick=function(){stop=true;ss.cancel();now.textContent='已停止'};
 if(ss.onvoiceschanged!==undefined)ss.onvoiceschanged=function(){};})();</script>
+<h3>00　词尾总表（一页看完） <small>Endings only</small></h3>
+<p>只列词尾，按你默写的格式：左边阳性（deva），右边中性（vana）。<b>合并的格子 = 同形词尾</b>；中性只写和阳性不同的格，其余五格同阳性。</p>
+<div class="wrap"><table class="endt">
+<tr><th rowspan="2">格</th><th colspan="3">阳性 m.（deva-）</th><th colspan="3" class="nh">中性 n.（vana-）</th></tr>
+<tr><th>单数</th><th>双数</th><th>复数</th><th class="nh">单数</th><th class="nh">双数</th><th class="nh">复数</th></tr>
+<tr><th>主格</th><td>aḥ</td><td rowspan="2" class="mg">au</td><td>āḥ</td><td rowspan="2" class="nc">am</td><td rowspan="2" class="nc">e</td><td rowspan="2" class="nc">āni</td></tr>
+<tr><th>宾格</th><td>am</td><td>ān</td></tr>
+<tr><th>具格</th><td>ena</td><td rowspan="3" class="mg">ābhyām</td><td>aiḥ</td><td colspan="3" rowspan="5" class="same">同阳性<br><small>（变 van- 即可：vanena、vanābhyām、vanebhyaḥ……）</small></td></tr>
+<tr><th>为格</th><td>āya</td><td rowspan="2" class="mg">ebhyaḥ</td></tr>
+<tr><th>从格</th><td>āt</td></tr>
+<tr><th>属格</th><td>asya</td><td rowspan="2" class="mg">ayoḥ</td><td>ānām</td></tr>
+<tr><th>处格</th><td>e</td><td>eṣu</td></tr>
+<tr><th>呼格</th><td>a</td><td>au</td><td>āḥ</td><td class="nc">a</td><td class="nc">e</td><td class="nc">āni</td></tr>
+</table></div>
+<p class="note">读法：双数 <b>3 · 3 · 2</b>（au／ābhyām／ayoḥ）；复数为格 = 从格（ebhyaḥ）；主格 = 呼格（复数 āḥ、双数 au）；中性只记 <b>am · e · āni</b>，呼格单数是 a。</p>
 <h3>01　先找规律，再背词尾</h3>
 <p>主宾工与，从属处呼。阳性 deva（神）与中性 vana（森林）只在主、宾、呼格的部分形式不同；其余五格完全共用。</p>
 <p>每个格的“记忆问题”和单数形式见 03 的合并表。</p>
