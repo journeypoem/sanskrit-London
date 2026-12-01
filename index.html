@@ -225,25 +225,7 @@ summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outlin
 
 <p>🎧 <a id="audioPage" href="音频复习/sanskrit-a-stems-v2-audio.html">词尾星座 + 期末词汇音频页</a> <span id="audioNote" class="src"></span></p>
 <script>if(location.protocol!=="file:"){var a=document.getElementById("audioPage");a.removeAttribute("href");a.style.color="var(--muted)";document.getElementById("audioNote").textContent="（这个页面在你的 Mac 上：请打开期末考试文件夹里的“梵文1A期末复习.html”再点）";}</script>
-<h3>🔊 听口诀（边走边听）</h3>
-<p>用手机或电脑自带的语音朗读：中文说明用中文语音，梵文用印地语语音读天城体（发音接近梵文，但不是梵文专业录音）。<b>需要保持屏幕亮着</b>，锁屏后部分手机会停止朗读。</p>
-<p><button id="ttsPlay" type="button">▶ 播放</button> <button id="ttsStop" type="button">■ 停止</button>
- 重复 <select id="ttsRep"><option>1</option><option selected>3</option><option>5</option><option>10</option></select> 遍
- 语速 <select id="ttsRate"><option value="0.7">慢</option><option value="0.85" selected>中</option><option value="1">正常</option></select>
- <span id="ttsNow" class="src"></span></p>
-<p class="src" id="ttsWarn"></p>
-<script>(function(){var SEQ=[["zh-CN", "梵语 a 词干变格口诀。先听双数：三，三，二。"], ["zh-CN", "主宾呼"], ["hi-IN", "देवौ"], ["zh-CN", "工与从"], ["hi-IN", "देवाभ्याम्"], ["zh-CN", "属处"], ["hi-IN", "देवयोः"], ["zh-CN", "中性双数，主宾呼"], ["hi-IN", "वने"], ["zh-CN", "单数，与神相遇的旅程。"], ["zh-CN", "主格"], ["hi-IN", "देवः"], ["zh-CN", "啊！神来了。"], ["zh-CN", "宾格"], ["hi-IN", "देवम्"], ["zh-CN", "啊姆！看见神，惊讶闭嘴。"], ["zh-CN", "工具格"], ["hi-IN", "देवेन"], ["zh-CN", "一拿起神的手，与神同行。"], ["zh-CN", "与格"], ["hi-IN", "देवाय"], ["zh-CN", "啊呀！给神献花。"], ["zh-CN", "从格"], ["hi-IN", "देवात्"], ["zh-CN", "从神那里离开，末尾 t 收住。"], ["zh-CN", "属格"], ["hi-IN", "देवस्य"], ["zh-CN", "啊，是呀！这是神的宝物。"], ["zh-CN", "处所格"], ["hi-IN", "देवे"], ["zh-CN", "诶！在哪里？在神那里。"], ["zh-CN", "呼格"], ["hi-IN", "देव"], ["zh-CN", "直接呼唤：神啊！"], ["zh-CN", "阳性复数口诀。第一句，主、宾、工。"], ["hi-IN", "देवाः"], ["hi-IN", "देवान्"], ["hi-IN", "देवैः"], ["zh-CN", "啊！安心！爱！"], ["zh-CN", "第二句，与、从。"], ["hi-IN", "देवेभ्यः"], ["hi-IN", "देवेभ्यः"], ["zh-CN", "诶别呀！诶别呀！"], ["zh-CN", "第三句，属、处、呼。"], ["hi-IN", "देवानाम्"], ["hi-IN", "देवेषु"], ["hi-IN", "देवाः"], ["zh-CN", "啊那嘛！诶宿！啊！"], ["zh-CN", "中性黄金口诀：am，e，āni。"], ["hi-IN", "वनम्"], ["hi-IN", "वने"], ["hi-IN", "वनानि"], ["zh-CN", "主格和宾格相同。单数呼格是"], ["hi-IN", "वन"]];var ss=window.speechSynthesis,stop=false;
-var now=document.getElementById('ttsNow'),warn=document.getElementById('ttsWarn');
-if(!ss){warn.textContent='这个浏览器不支持语音朗读，请换 Safari 或 Chrome。';return;}
-function pick(l){var v=ss.getVoices();return v.find(function(x){return x.lang.replace('_','-').indexOf(l)===0})||v.find(function(x){return x.lang.indexOf(l.slice(0,2))===0});}
-function play(){stop=false;ss.cancel();var reps=+document.getElementById('ttsRep').value,rate=+document.getElementById('ttsRate').value,i=0,r=0;
- if(!pick('hi-IN'))warn.textContent='没有找到印地语语音，梵文会用默认语音读；iPhone 可在 设置→辅助功能→朗读内容→声音 里下载“印地语”。';
- function next(){if(stop)return;if(i>=SEQ.length){r++;i=0;if(r>=reps){now.textContent='播放完毕';return;}}
-  var it=SEQ[i++],u=new SpeechSynthesisUtterance(it[1]);u.lang=it[0];var v=pick(it[0]);if(v)u.voice=v;u.rate=rate;
-  now.textContent='第 '+(r+1)+' 遍：'+it[1];u.onend=function(){setTimeout(next,it[0]==='hi-IN'?450:250)};u.onerror=u.onend;ss.speak(u);}
- next();}
-document.getElementById('ttsPlay').onclick=play;document.getElementById('ttsStop').onclick=function(){stop=true;ss.cancel();now.textContent='已停止'};
-if(ss.onvoiceschanged!==undefined)ss.onvoiceschanged=function(){};})();</script>
+
 <h3>00　词尾总表（一页看完） <small>Endings only</small></h3>
 <p>只列词尾，按你默写的格式：左边阳性（deva），右边中性（vana）。<b>合并的格子 = 同形词尾</b>；中性只写和阳性不同的格，其余五格同阳性。</p>
 <div class="wrap"><table class="endt">
