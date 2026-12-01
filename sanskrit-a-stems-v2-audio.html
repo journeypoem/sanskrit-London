@@ -11,25 +11,44 @@ const groups=[['e','#DDEBD3','#729854',[[4,0],[4,1],[4,7],[0,6]]],['am','#F8E1CB
 #exam-words audio[controls] {display:block;width:min(100%,26em);margin:.45rem 0 1rem}
 @media(max-width:520px){#exam-words .exam-word{grid-template-columns:1fr 1fr auto}
 #exam-words .exam-gloss{grid-row:2;grid-column:1/-1}}
-</style><main class="memory" id="meeting-the-god">
+</style><style>
+#meeting-the-god{border:1px solid #dce8e0}
+#meeting-the-god p{text-align:left}
+#meeting-the-god audio{display:block;width:min(100%,34rem);margin:.65rem 0 1rem}
+.story-table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid #dae5df;border-radius:10px;overflow:hidden;font-size:.95rem}
+.story-table th,.story-table td{text-align:left;padding:.65rem .6rem;border-bottom:1px solid #e0ebe4;vertical-align:middle}
+.story-table thead th{background:#dcece2;color:#24483b}
+.story-table tbody th{white-space:nowrap;color:#24483b}
+.story-table tbody tr:nth-child(even){background:#f2f8f4}
+.story-table tbody tr:last-child>*{border-bottom:0}
+.story-form span,.story-form i{display:block;white-space:nowrap}
+.story-form span{font-size:1.15rem}
+@media(max-width:500px){.story-table th,.story-table td{padding:.48rem .3rem;font-size:.82rem}}
+</style>
+<main class="memory" id="meeting-the-god">
 <h2>与神相遇的旅程</h2>
-<p>想象自己遇见一位神。沿着八个画面，按顺序回忆阳性单数 <i>deva</i> 的八格。</p>
-<ol style="line-height:1.9">
-<li><b>主格 · 谁来了？</b> 神来了。<span lang="sa-Deva">देवः</span> <i>devaḥ</i></li>
-<li><b>宾格 · 看见谁？</b> 我看见神。<span lang="sa-Deva">देवम्</span> <i>devam</i></li>
-<li><b>具格 · 和谁同行？</b> 我牵起神的手，与神同行。<span lang="sa-Deva">देवेन</span> <i>devena</i></li>
-<li><b>为格 · 献花给谁？</b> 我给神献花。<span lang="sa-Deva">देवाय</span> <i>devāya</i></li>
-<li><b>从格 · 从谁那里离开？</b> 我从神那里离开。<span lang="sa-Deva">देवात्</span> <i>devāt</i></li>
-<li><b>属格 · 谁的宝物？</b> 这是神的宝物。<span lang="sa-Deva">देवस्य</span> <i>devasya</i></li>
-<li><b>处格 · 在哪里？</b> 在神那里。<span lang="sa-Deva">देवे</span> <i>deve</i></li>
-<li><b>呼格 · 呼唤谁？</b> 神啊！<span lang="sa-Deva">देव</span> <i>deva</i></li>
-</ol>
-<p><a href="#exam-words">去听期末词汇</a></p>
+<p>跟着八个场景复习 <i>deva</i> 的阳性单数八格。每站先听问题，停顿时想想词形，再听梵文答案。</p>
+<audio controls preload="none" src="meeting-the-god.mp3" aria-label="播放与神相遇的旅程"></audio>
+<table class="story-table" aria-label="阳性单数八格故事">
+<thead><tr><th scope="col">格</th><th scope="col">提示</th><th scope="col">故事</th><th scope="col">梵文词形</th></tr></thead>
+<tbody>
+<tr><th scope="row">主格</th><td>谁来了？</td><td>神来了。</td><td class="story-form"><span lang="sa-Deva">देवः</span><i>devaḥ</i></td></tr>
+<tr><th scope="row">宾格</th><td>看见谁？</td><td>我看见神。</td><td class="story-form"><span lang="sa-Deva">देवम्</span><i>devam</i></td></tr>
+<tr><th scope="row">具格</th><td>和谁同行？</td><td>我牵起神的手，与神同行。</td><td class="story-form"><span lang="sa-Deva">देवेन</span><i>devena</i></td></tr>
+<tr><th scope="row">为格</th><td>献花给谁？</td><td>我给神献花。</td><td class="story-form"><span lang="sa-Deva">देवाय</span><i>devāya</i></td></tr>
+<tr><th scope="row">从格</th><td>从谁那里离开？</td><td>我从神那里离开。</td><td class="story-form"><span lang="sa-Deva">देवात्</span><i>devāt</i></td></tr>
+<tr><th scope="row">属格</th><td>谁的宝物？</td><td>这是神的宝物。</td><td class="story-form"><span lang="sa-Deva">देवस्य</span><i>devasya</i></td></tr>
+<tr><th scope="row">处格</th><td>在哪里？</td><td>在神那里。</td><td class="story-form"><span lang="sa-Deva">देवे</span><i>deve</i></td></tr>
+<tr><th scope="row">呼格</th><td>呼唤谁？</td><td>神啊！</td><td class="story-form"><span lang="sa-Deva">देव</span><i>deva</i></td></tr>
+</tbody></table>
 </main>
 <main id="exam-words" lang="zh-CN">
 <h2>期末考试必考词汇</h2>
 <p class="exam-intro">点击任一词条播放梵文。天城体和 IAST 转写按期末词表整理，词干条目的连字符只显示在转写中。</p>
-<div><strong>期末词汇连听</strong> · <a href="exam-vocabulary.mp3" download>下载 MP3</a>
+<div><strong>走路循环听 · 故事 + 期末词汇</strong> · <a href="sanskrit-story-vocabulary-loop.mp3" download>下载 MP3</a>
+<p class="exam-intro">先听「与神相遇的旅程」，接着复习 76 个词。每个词按梵文、中文释义、英文释义的顺序播放。这条音轨默认循环。</p>
+<audio controls loop preload="none" src="sanskrit-story-vocabulary-loop.mp3" aria-label="循环播放故事和期末词汇"></audio>
+<strong>期末词汇连听 · 只听梵文</strong> · <a href="exam-vocabulary.mp3" download>下载 MP3</a>
 <audio controls preload="none" src="exam-vocabulary.mp3"></audio>
 </div>
 <div role="status" id="exam-playback"></div><audio id="exam-word-audio" hidden preload="none"></audio>
@@ -40,7 +59,7 @@ const groups=[['e','#DDEBD3','#729854',[[4,0],[4,1],[4,7],[0,6]]],['am','#F8E1CB
   const words = document.getElementById('exam-words');
   const status = document.getElementById('exam-playback');
   const player = document.getElementById('exam-word-audio');
-  const tracks = [...words.querySelectorAll('audio[controls]')];
+  const tracks = [...document.querySelectorAll('audio[controls]')];
   tracks.forEach(track => track.addEventListener('play', () => {
     player.pause();
     tracks.filter(other => other !== track).forEach(other => other.pause());
