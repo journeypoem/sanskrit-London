@@ -72,7 +72,7 @@ table.endt td,table.endt th{text-align:center;vertical-align:middle;font-size:17
 .sep{display:block;font-size:11px;color:var(--neu-fg);margin-top:6px;border-top:1px dashed var(--line);padding-top:4px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 12px}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:0 7px;border-radius:999px;margin-right:4px;vertical-align:1px}
-.t-off{background:var(--neu-bg);color:var(--neu-fg)} .t-inf{background:var(--sh-bg);color:var(--sh-fg)} .t-chk{background:var(--len-bg);color:var(--len-fg)} .t-new{background:#ffe0b2;color:#8a3b00} b.opt{color:var(--rx-fg);font-weight:700} details.optap{margin:40px 0 10px;font-size:13px;color:var(--muted)} details.optap>summary{font-size:12px;color:var(--muted);opacity:.6;cursor:pointer} details.optap[open]{font-size:15px;color:inherit}
+.t-off{background:var(--neu-bg);color:var(--neu-fg)} .t-inf{background:var(--sh-bg);color:var(--sh-fg)} .t-chk{background:var(--len-bg);color:var(--len-fg)} .t-new{background:#ffe0b2;color:#8a3b00} b.opt{color:var(--rx-fg);font-weight:700} td.rxc{outline:2px solid #d9534f;outline-offset:-3px} .rxs{color:#c0392b;font-size:12px} details.optap{margin:40px 0 10px;font-size:13px;color:var(--muted)} details.optap>summary{font-size:12px;color:var(--muted);opacity:.6;cursor:pointer} details.optap[open]{font-size:15px;color:inherit}
 .note{border-left:4px solid var(--accent);background:var(--accent-soft);padding:10px 14px;margin:0 0 16px}
 .warn{border-left:4px solid var(--rx-fg);background:var(--rx-bg);padding:10px 14px;margin:0 0 16px}
 ul,ol{margin:0 0 12px;padding-left:22px} li{margin:3px 0}
@@ -260,15 +260,16 @@ summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outlin
 <div class="wrap"><table class="endt">
 <tr><th rowspan="2">格</th><th colspan="3">阳性 m.（deva-）</th><th colspan="3" class="nh">中性 n.（vana-）</th></tr>
 <tr><th>单数</th><th>双数</th><th>复数</th><th class="nh">单数</th><th class="nh">双数</th><th class="nh">复数</th></tr>
-<tr><th>主格</th><td>aḥ</td><td rowspan="2" class="mg">au</td><td>āḥ</td><td rowspan="2" class="nc">am</td><td rowspan="2" class="nc">e</td><td rowspan="2" class="nc">āni</td></tr>
+<tr><th>主格</th><td>aḥ</td><td rowspan="2" class="mg">au</td><td>āḥ</td><td rowspan="2" class="nc">am</td><td rowspan="2" class="nc">e</td><td rowspan="2" class="nc rxc">āni<br><small class="rxs">有 r／ṛ／ṣ → ā<b>ṇ</b>i</small></td></tr>
 <tr><th>宾格</th><td>am</td><td>ān</td></tr>
-<tr><th>具格</th><td>ena</td><td rowspan="3" class="mg">ābhyām</td><td>aiḥ</td><td colspan="3" rowspan="5" class="same">同阳性<br><small>（变 van- 即可：vanena、vanābhyām、vanebhyaḥ……）</small></td></tr>
+<tr><th>具格</th><td class="rxc">ena<br><small class="rxs">有 r／ṛ／ṣ → e<b>ṇ</b>a</small></td><td rowspan="3" class="mg">ābhyām</td><td>aiḥ</td><td colspan="3" rowspan="5" class="same">同阳性<br><small>（变 van- 即可：vanena、vanābhyām、vanebhyaḥ……）<br><span class="rxs">卷舌同阳性：具格单数 mitr<b>eṇ</b>a、属格复数 mitr<b>āṇ</b>ām</span></small></td></tr>
 <tr><th>为格</th><td>āya</td><td rowspan="2" class="mg">ebhyaḥ</td></tr>
 <tr><th>从格</th><td>āt</td></tr>
-<tr><th>属格</th><td>asya</td><td rowspan="2" class="mg">ayoḥ</td><td>ānām</td></tr>
+<tr><th>属格</th><td>asya</td><td rowspan="2" class="mg">ayoḥ</td><td class="rxc">ānām<br><small class="rxs">有 r／ṛ／ṣ → ā<b>ṇ</b>ām</small></td></tr>
 <tr><th>处格</th><td>e</td><td>eṣu</td></tr>
-<tr><th>呼格</th><td>a</td><td>au</td><td>āḥ</td><td class="nc">a</td><td class="nc">e</td><td class="nc">āni</td></tr>
+<tr><th>呼格</th><td>a</td><td>au</td><td>āḥ</td><td class="nc">a</td><td class="nc">e</td><td class="nc rxc">āni<br><small class="rxs">有 r／ṛ／ṣ → ā<b>ṇ</b>i</small></td></tr>
 </table></div>
+<p class="note"><span class="rxs">■ 红框</span>＝会卷舌的词尾，只有这 3 个：<b>-ena、-ānām、-āni</b>。词里有 r、ṛ、ṣ（表 2.2 的 16 个词）就写 ṇ；宾格复数 -ān 的 n 在词末，不变。</p>
 <p class="note">读法：双数 <b>3 · 3 · 2</b>（au／ābhyām／ayoḥ）；复数为格 = 从格（ebhyaḥ）；主格 = 呼格（复数 āḥ、双数 au）；中性只记 <b>am · e · āni</b>，呼格单数是 a。</p>
 <p class="note">⚠ <b>易错提醒（2026-12-01 默写）</b>：具格复数写 <b>-aiḥ</b>（devaiḥ，देवैः），<b>a 上面不加长音符</b>。ai 本身就是一个复合元音（ऐ / ै），已经算长音，不要写成 āiḥ。</p>
 <p class="note">🌙 <b>口诀：那么睡一宿</b>（复数属格 → 处格，表里上下两格）：<b>“那么”</b> = 属格复数 <b>-ānām</b>（devānām，देवानाम्）；<b>“睡一宿”</b> = 处格复数 <b>-eṣu</b>（deveṣu，देवेषु）。阳性、中性相同。</p>
