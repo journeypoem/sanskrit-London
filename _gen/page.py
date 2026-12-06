@@ -102,7 +102,7 @@ out=[]
 o=out.append
 o('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sanskrit Language 1A 期末复习</title><style>'+CSS+'</style></head><body>')
 o('''<nav><div class="in"><span class="brand">梵文 1A 期末</span>
-<a href="#overview">概览</a><a href="#key">★ Key Learning</a><a href="#verbs">一 动词</a><a href="#nouns">二 名词</a><a href="#syntax">三 句法与解读</a><a href="#vocab">四 词汇</a><a href="#exam">五 应试</a><a href="#ex-form">六 改数</a><a href="#sentences">七 梵译英</a><a href="#ex-e2s">八 英译梵</a><a href="#links">九 网址</a><a href="#errors">十 错题集</a><a href="#extra">十一 扩充知识</a></div></nav><main>''')
+<a href="#overview">概览</a><a href="#key">★ Key Learning</a><a href="#verbs">一 动词</a><a href="#nouns">二 名词</a><a href="#syntax">三 句法与解读</a><a href="#vocab">四 词汇</a><a href="#exam">五 应试</a><a href="#ex-form">六 变换</a><a href="#sentences">七 梵译英</a><a href="#ex-e2s">八 英译梵</a><a href="#links">九 网址</a><a href="#errors">十 错题集</a><a href="#extra">十一 扩充知识</a></div></nav><main>''')
 
 # ================= OVERVIEW =================
 o('''<header><h1>Sanskrit Language 1A 期末复习</h1>
@@ -125,6 +125,7 @@ o(T('表 0.1　考试范围 <span class="tag t-off">官方</span>','Examinable m
   ['2','a 词干阳性、中性名词的变格 <small>Declension of masculine and neuter a-stems</small>','CIS ch. 6, pp. 57–58　→ 模块二'],
   ['3','句子 <small>Sentences</small>：Chapter 6 Exercise 4；Chapter 7 Exercise 7','pp. 62–63；pp. 78–79　→ 模块七 ② 复习包'],
   ['4','期末词汇表（选自 Chapters 1–7），见老师的 <i>Final Exam Revision Pack</i> <small>Vocabulary: see the revision pack</small>','→ 模块四']]))
+o('<p class="note" style="border-left:4px solid #c0392b"><span class="tag t-new">12-06 更新</span> <span class="tag t-off">老师说明</span> <b>今年期末结构和 2025 年不同</b>：梵译英 5 句 55 分；英译梵 <b>只有 1 句</b> 15 分；变换 <b>10 题 30 分</b>（5 动词 ＋ 5 名词或形容词）。新旧对比见 <a href="#exam-layout">模块五开头</a>。</p>')
 o('<p class="note"><span class="tag t-off">老师说明</span><b>2026-12-03 课上再次强调：<i>Final Exam Revision Pack</i> 就是全部重点。</b>Moodle Week 10 同日更新：Session 1 复习课老师会回答<b>复习包句子和 2025 年期末卷</b>的问题；“You will find everything you need to revise in the Final Exam Revision Pack”。新上传 Maurer 短篇阅读（USEFUL FOR REVISION）。网站上凡是复习包没收的内容（Ch. 6 第 18 句、Ch. 7 第 2、8、10 句、元音等级、OPTIONAL 材料、扩充知识），都已标为非重点或不考。</p>')
 o('<p class="note"><span class="tag t-off">官方</span><b>2026-12-02 更新</b>：老师把复习材料合成一份 <i>Final Exam Revision Pack</i>（8 页）：词汇表、卷舌化词形、Ch. 6 和 Ch. 7 句子及答案（不含 Ch. 6 第 18 句、Ch. 7 第 2、8、10 句）、10 个附加句及答案（→ 模块七 ②）、变位表和变格表。'+S('pack')+'</p>')
 o('<p><span class="tag t-off">官方</span>期末不要求写出现在时形式的词根和动词类别（roots and verb classes）。</p>')
@@ -382,7 +383,7 @@ from patterns import patterns
 o(patterns(W,T))
 o('''<h3 id="ready">5.4　准备就绪的标准 <small>Readiness criteria</small></h3><ol>
 <li>3 分钟内默写表 2.1a、2.1b（阳性、中性分开），全对。</li><li>任选 5 个动词写出全部 9 个形式，含 -aya- 动词。</li>
-<li>复习包 34 句不看答案双向翻译（模块七 ②、模块八 ②），正确率 90% 以上。</li><li>限时 60 分钟完成 2025 年期末卷，85 分以上。</li></ol>''')
+<li>复习包 34 句不看答案双向翻译（模块七 ②、模块八 ②），正确率 90% 以上。</li><li>限时 60 分钟完成 2025 年期末卷，85 分以上（<span class="tag t-new">12-06 更新</span> 去年结构不同，只作练习）。</li><li>三份期中卷的 18 道动词变换全对（今年变换考 5 个动词）。</li></ol>''')
 o('</section>')
 
 # ================= PRACTICE =================

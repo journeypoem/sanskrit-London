@@ -87,7 +87,7 @@ def patterns(W,T):
     o.append('<h4>四、额外的发现</h4><ol>')
     o.append('<li>'+FACT+' <b>期末把复习包里的人称、数全换了。</b>复习包 42 个动词里第三人称单数 19 个（45%），第二人称只有 4 个；2025 期末 11 个动词里第二人称就有 5 个（vardhayathaḥ、drāvayathaḥ、pātayatha、smaratha、viśasi），9 种人称×数用了 7 种。背熟原句还不够，要会把同一句换人称、换数。</li>')
     o.append('<li>'+FACT+' <b>期末用了复习包里从没出现过的变格形式</b>：复数处格 yuddheṣu、复数具格 bālaiḥ、复数从格 vṛkṣebhyaḥ、中性双数 mitre（the two friends）在复习包 34 句里一次都没有；改数题又考了中性双数 vane。所以表 2.1 的全部 24 格都要会。</li>')
-    o.append('<li>'+FACT+' <b>卷舌形式：梵译英要认，改数要写</b>。2025 期末共 5 个卷舌形式：<b>梵译英</b> 3 个（第 1 题 nagarāṇi ×2、第 2 题 mitrāṇi），是题目给好的，认出 -āṇi 是中性复数主／宾格即可；<b>改数</b> 2 个（mitraiḥ → mitreṇa、nagarasya → nagarāṇām），要自己写出 ṇ，6 题里占 2 题，今年改数分值提高；<b>英译梵</b> 0 个（aśvānām、phalāni 词里没有 r，不卷舌）。但复习包高频词里 mitrāṇi、gṛhāṇi、puruṣeṇa、narāṇām 都会卷舌，今年英译梵写到也要写对。</li>')
+    o.append('<li>'+FACT+' <b>卷舌形式：梵译英要认，改数要写</b>。2025 期末共 5 个卷舌形式：<b>梵译英</b> 3 个（第 1 题 nagarāṇi ×2、第 2 题 mitrāṇi），是题目给好的，认出 -āṇi 是中性复数主／宾格即可；<b>改数</b> 2 个（mitraiḥ → mitreṇa、nagarasya → nagarāṇām），要自己写出 ṇ，6 题里占 2 题；<span class="tag t-new">12-06 更新</span> 今年变换 10 题 30 分，还会考动词；<b>英译梵</b> 0 个（aśvānām、phalāni 词里没有 r，不卷舌）。但复习包高频词里 mitrāṇi、gṛhāṇi、puruṣeṇa、narāṇām 都会卷舌，今年英译梵写到也要写对。</li>')
     o.append('<li>'+FACT+' <b>改数用的词全是翻译题里的高频词</b>：mitra、nagara、śūra、aśva、nṛpa、vana，都在 2025 年翻译题里出现过，也都在表 5.1 前 21 名；6 题考了 6 个不同的格（具、属、主、处、宾、呼）。</li>')
     o.append('<li>'+INF+' <b>2025 没考、但复习包里高频的，今年可能出</b>：名词 nara（6）、puruṣa（4）、putra（3）、vyāghra（3）；不变词 eva（3）——2025 只用了 ca、api、kim、iti、prati、saha 六个，eva、na、tu、vā、iva、atra、tatra 都没用。<br>'
       '<b>及物动词的使役</b>：2025 只考了不及物动词的使役（使长、使跑、使落）；老师 12-03 课上强调的附加句第 5–7 句正是 harati → hārayati“让仆人搬果子”，宾格＋宾格和宾格＋具格这两种结构 2025 一次都没考。老师说会考的 Ch. 7 第 9 句 mitrāṇi <b>eva</b> smarāmi gṛhaṃ ca nayāmi 正好有 eva。</li></ol>')

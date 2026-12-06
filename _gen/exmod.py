@@ -135,12 +135,19 @@ STRUCT=('<p class="note"><b>本模块结构</b>：① 真题（标明哪份卷�
 
 def ex_form(W):
     R=prow('tf'); N=sum(n for _,n in R)
-    o=[f'<section id="ex-form"><h2>模块六　改数（共 {N} 题）<small>Module 6 · Transformation (exam Part 3)</small></h2>',
-       '<p class="lead">对应期末第 3 部分：同一个格（人称），换一个数。2025 年期末只考名词；今年改数分值会提高。</p>',LEGEND,summary(R)]
-    o.append(f'<h3 id="ex-tf">① 真题（{cnt(P.PARTS["tf"])} 题）</h3>')
-    o.append('<p class="note">2025 年期末考名词；三份期中卷考动词（人称不变，只改数）。</p>')
+    o=[f'<section id="ex-form"><h2>模块六　变换（真题 {N} 题）<small>Module 6 · Forms (exam Part 3)</small></h2>',
+       '<p class="lead">对应期末第 3 部分。<span class="tag t-new">12-06 更新</span> <span class="tag t-off">老师说明</span> 今年 <b>10 题、30 分</b>：<b>5 个动词 ＋ 5 个名词或形容词</b>，每题 3 分；可能换数、换人称（动词）或换格（名词、形容词）。</p>'
+       '<p class="note"><b>和旧版的区别</b>：原来这里写“同一个格（人称），换一个数；2025 年期末只考名词”。今年<b>动词也考</b>，而且不只换数。往年真题<b>只有换数</b>：名词 6 题（2025 期末）、动词 18 题（三份期中卷）——动词这 18 题今年正好用得上。</p>',LEGEND,summary(R)]
+    o.append(f'<h3 id="ex-tf">① 真题（{cnt(P.PARTS["tf"])} 题：名词 6 ＋ 动词 18）</h3>')
+    o.append('<p class="note">2025 年期末考名词（同一个格，换数）；三份期中卷考动词（人称不变，只换数）。</p>')
     o.append(paper_block(P.PARTS['tf'],W,'tf'))
-    o.append('<h3>② 复习包</h3><p>复习包里<b>没有改数练习题</b>，只有做改数要用的两张表：现在时变位表（→ 表 1.1、1.2）和 a 词干变格表（→ 2.0 词尾总表、表 2.1），以及卷舌化形式（→ 表 2.2）。练习就用上面的真题。</p>')
+    o.append('<h3>② 老师复习材料里的变换例题</h3>'
+      '<p>'+SRC('老师材料','Revision for First In-Class Test')+' 讲义末尾 <i>Exercise on form transformation</i>：<i>Change number for a given form, using verbs from the list in this handout.</i> 老师只给了两个例子：</p><ol>'
+      '<li>'+W('गच्छति','gacchati')+' → 复数 singular → plural'+'<details><summary>显示老师答案</summary>'+W('गच्छन्ति','gacchanti')+'<small class="mu">3rd sg → 3rd pl</small></details></li>'
+      '<li>'+W('गच्छावः','gacchāvaḥ')+' → 单数 dual → singular'+'<details><summary>显示老师答案</summary>'+W('गच्छामि','gacchāmi')+'<small class="mu">1st du → 1st sg</small></details></li></ol>'
+      '<p>'+SRC('老师材料','Final Exam Revision Pack')+' 期末复习包里<b>没有变换练习题</b>，只有做变换要用的表：现在时变位表（→ 表 1.1、1.2）和 a 词干变格表（→ 2.0 词尾总表、表 2.1），以及卷舌化形式（→ 表 2.2）。复习包词汇表里的 <b>24 个动词</b>（另有 4 个使役形式，→ 模块四）都可能被考，练习时任选一个形式，按表换数、换人称。</p>')
+    o.append('<h3>③ 今年新增、往年没有真题的两种 <span class="tag t-new">12-06 更新</span></h3>'
+      '<p class="note"><b>动词换人称</b>：人称变、数不变（或按题目同时变），查表 1.1 的词尾行。<b>名词、形容词换格</b>：数不变，按题目换到另一个格，查表 2.1a、2.1b，最后检查卷舌化。老师没有出过这两种的例题，这里只给方法，不自己出题。</p>')
     o.append('</section>')
     return ''.join(o)
 
@@ -149,7 +156,7 @@ def ex_s2e(W):
     R=prow('s2e')+[(SRC('老师材料','复习包 Ch. 6 Ex. 4'),len(P6)),(SRC('老师材料','复习包 Ch. 7 Ex. 7'),len(P7)),(SRC('老师材料','复习包附加句'),len(ADD))]
     N=sum(n for _,n in R)
     o=[f'<section id="sentences"><h2>模块七　梵译英（共 {N} 句）<small>Module 7 · Sanskrit → English (exam Part 1)</small></h2>',
-       '<p class="lead">对应期末第 1 部分。题目只给天城体。</p>',STRUCT,LEGEND,summary(R),
+       '<p class="lead">对应期末第 1 部分。题目只给天城体。<span class="tag t-new">12-06 更新</span> 今年 <b>5 句、55 分</b>（4 短句各 10 分 ＋ 1 长句 15 分），2025 年是 3 句 46 分。</p>',STRUCT,LEGEND,summary(R),
        '<p class="note"><b>用法</b>：先遮住两个下拉，自己译成英文；再打开“逐词分析”核对格、数、人称；最后打开“参考译文”（英文是老师复习包的答案；中文和逐词分析是我按答案整理的）。</p>']
     o.append(f'<h3 id="ex-s2e-p">① 2025 年期末真题（{cnt(P.PARTS["s2e"])} 句）</h3><p class="note">2025 年期末第 1、2 题的逐词分析附在各自答案下。</p>')
     o.append(paper_block(P.PARTS['s2e'],W,'s2e'))
@@ -172,7 +179,7 @@ def ex_e2s(W):
     R=prow('e2s')+[(SRC('老师材料','复习包 Ch. 6 Ex. 4 · 反向'),len(P6)),(SRC('老师材料','复习包 Ch. 7 Ex. 7 · 反向'),len(P7)),(SRC('老师材料','复习包附加句 · 反向'),len(ADD))]
     N=sum(n for _,n in R)
     o=[f'<section id="ex-e2s"><h2>模块八　英译梵（共 {N} 句）<small>Module 8 · English → Sanskrit (exam Part 2)</small></h2>',
-       '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。</p>',STRUCT,LEGEND,summary(R)]
+       '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。<span class="tag t-new">12-06 更新</span> 今年<b>只有 1 句、15 分</b>（2025 年是 3 句 42 分）；只用词汇表的词，和复习包句子<b>非常像</b>——所以 ② 复习包句子是重点。</p>',STRUCT,LEGEND,summary(R)]
     o.append(f'<h3 id="ex-e2s-p">① 2025 年期末真题（{cnt(P.PARTS["e2s"])} 句）</h3>')
     o.append(paper_block(P.PARTS['e2s'],W,'e2s'))
     o.append(f'<h3 id="ex-rev">② 复习包：看老师的英文，写出梵文原句（{len(P6)+len(P7)+len(ADD)} 句） '+S('pack')+'</h3>')
@@ -206,7 +213,7 @@ def ex_e2s(W):
     R=prow('e2s')+[(SRC('老师材料','复习包 Ch. 6 Ex. 4 · 反过来用'),len(P6)),(SRC('老师材料','复习包 Ch. 7 Ex. 7 · 反过来用'),len(P7)),(SRC('老师材料','复习包附加句 · 反过来用'),len(ADD))]
     N=sum(n for _,n in R)
     o=[f'<section id="ex-e2s"><h2>模块八　英译梵（共 {N} 句）<small>Module 8 · English → Sanskrit (exam Part 2)</small></h2>',
-       '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。</p>',STRUCT,LEGEND,summary(R)]
+       '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。<span class="tag t-new">12-06 更新</span> 今年<b>只有 1 句、15 分</b>（2025 年是 3 句 42 分）；只用词汇表的词，和复习包句子<b>非常像</b>——所以 ② 复习包句子是重点。</p>',STRUCT,LEGEND,summary(R)]
     o.append(f'<h3 id="ex-e2s-p">① 2025 年期末真题（{cnt(P.PARTS["e2s"])} 句）</h3>')
     o.append(paper_block(P.PARTS['e2s'],W,'e2s'))
     o.append(f'<h3 id="ex-rev">② 复习包句子反过来用（老师没有指定方向）（{len(P6)+len(P7)+len(ADD)} 句） '+S('pack')+'</h3>')
@@ -242,7 +249,7 @@ def ex_s2e(W):
     R=prow('s2e')+[(SRC('老师材料','复习包 34 句（按重要性排序）'),len(RK))]
     N=sum(n for _,n in R)
     o=[f'<section id="sentences"><h2>模块七　梵译英（共 {N} 句）<small>Module 7 · Sanskrit → English (exam Part 1)</small></h2>',
-       '<p class="lead">对应期末第 1 部分。题目只给天城体。</p>',STRUCT,LEGEND,summary(R),
+       '<p class="lead">对应期末第 1 部分。题目只给天城体。<span class="tag t-new">12-06 更新</span> 今年 <b>5 句、55 分</b>（4 短句各 10 分 ＋ 1 长句 15 分），2025 年是 3 句 46 分。</p>',STRUCT,LEGEND,summary(R),
        '<p class="note"><b>用法</b>：先遮住两个下拉，自己译成英文；再打开“逐词分析”核对格、数、人称；最后打开“参考译文”（英文是老师复习包的答案；中文和逐词分析是我按答案整理的）。</p>']
     o.append(f'<h3 id="ex-s2e-p">① 2025 年期末真题（{cnt(P.PARTS["s2e"])} 句）</h3><p class="note">2025 年期末第 1、2 题的逐词分析附在各自答案下。</p>')
     o.append(paper_block(P.PARTS['s2e'],W,'s2e'))
@@ -261,7 +268,7 @@ def ex_e2s(W):
     R=prow('e2s')+[(SRC('老师材料','复习包 34 句 · 反过来用（按重要性排序）'),len(RK))]
     N=sum(n for _,n in R)
     o=[f'<section id="ex-e2s"><h2>模块八　英译梵（共 {N} 句）<small>Module 8 · English → Sanskrit (exam Part 2)</small></h2>',
-       '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。</p>',STRUCT,LEGEND,summary(R)]
+       '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。<span class="tag t-new">12-06 更新</span> 今年<b>只有 1 句、15 分</b>（2025 年是 3 句 42 分）；只用词汇表的词，和复习包句子<b>非常像</b>——所以 ② 复习包句子是重点。</p>',STRUCT,LEGEND,summary(R)]
     o.append(f'<h3 id="ex-e2s-p">① 2025 年期末真题（{cnt(P.PARTS["e2s"])} 句）</h3>')
     o.append(paper_block(P.PARTS['e2s'],W,'e2s'))
     o.append(f'<h3 id="ex-rev">② 复习包句子反过来用（{len(RK)} 句，按重要性排序；老师没有指定方向） '+S('pack')+'</h3>')
