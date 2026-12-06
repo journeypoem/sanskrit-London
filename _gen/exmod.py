@@ -263,7 +263,7 @@ def _tags(ch,n):
     return t
 def ex_s2e(W):
     P6,P7,O6,O7=_plan('s2e'); RK=ranked('s2e')
-    R=prow('s2e')+[(SRC('老师材料','复习包 34 句（按重要性排序）'),len(RK))]
+    R=prow('s2e')+[(SRC('老师材料','复习包 34 句（按重要性排序）'),len(RK)),(SRC('教材练习','Week 10 范围 · 复习包未收（CIS Ch. 6 #18、Ch. 7 #2、8、10）'),len(O6)+len(O7))]
     N=sum(n for _,n in R)
     o=[f'<section id="sentences"><h2>模块七　梵译英（共 {N} 句）<small>Module 7 · Sanskrit → English (exam Part 1)</small></h2>',
        '<p class="lead">对应期末第 1 部分。题目只给天城体。<span class="tag t-new">12-06 更新</span> 今年 <b>5 句、55 分</b>（4 短句各 10 分 ＋ 1 长句 15 分），2025 年是 3 句 46 分。</p>',STRUCT,LEGEND,summary(R),
@@ -282,7 +282,7 @@ def ex_s2e(W):
     return ''.join(o)
 def ex_e2s(W):
     P6,P7,O6,O7=_plan('e2s'); RK=ranked('e2s')
-    R=prow('e2s')+[(SRC('老师材料','复习包 34 句 · 反过来用（按重要性排序）'),len(RK))]
+    R=prow('e2s')+[(SRC('老师材料','复习包 34 句 · 反过来用（按重要性排序）'),len(RK)),(SRC('教材练习','Week 10 范围 · 复习包未收（CIS Ch. 6 #18、Ch. 7 #2、8、10）'),len(O6)+len(O7))]
     N=sum(n for _,n in R)
     o=[f'<section id="ex-e2s"><h2>模块八　英译梵（共 {N} 句）<small>Module 8 · English → Sanskrit (exam Part 2)</small></h2>',
        '<p class="lead">对应期末第 2 部分。老师说明：<b>只写天城体，不用写 IAST</b>。<span class="tag t-new">12-06 更新</span> 今年<b>只有 1 句、15 分</b>（2025 年是 3 句 42 分）；只用词汇表的词，和复习包句子<b>非常像</b>——所以 ② 复习包句子是重点。</p>',STRUCT,LEGEND,summary(R)]
