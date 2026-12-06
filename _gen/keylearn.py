@@ -27,7 +27,7 @@ ENTRIES=[
 <p><b>一、怎么选</b></p><ul>
 <li>英文以 <i>Do / Are / Is</i> 开头的一般疑问句（能用“是／不是”回答）→ 写 <b>api</b>。老师答案和复习包里的一般疑问句全都用 api。</li>
 <li>英文以 <i>Why / What</i> 开头 → 写 <b>kim</b>。</li>
-<li>词汇表说 kim 也可以在句首标记一般疑问句，但复习包和 4 套真题里都没有这种用法。英译梵遇到一般疑问句，写 api 最稳；梵译英看到句首的 kim，先按“为什么”试译。</li></ul>
+<li>词汇表说 kim 也可以在句首标记一般疑问句。<b>2025 年期末答案（12-06 发布）证实了这一点</b>：梵译英第 1 题 bālau kiṃ …，老师译 <i>why</i>，也接受一般疑问的译法；英译梵第 3 题写 kiṃ 代替 api 也接受。英译梵遇到一般疑问句，写 api 最稳；梵译英看到句首的 kim，先按“为什么”试译。</li></ul>
 <p><b>二、放在哪里</b></p><div class="wrap"><table><tr><th>情况</th><th>复习包例句</th></tr>
 <tr><td>没有呼格 → 句首</td><td><span class="dvi">अपि बालस्य मित्राणि शूराणि पापानि वा ।</span> <b>api</b> bālasya mitrāṇi śūrāṇi pāpāni <b>vā</b>（Ch. 6 #10）<br><i>Are the child’s friends heroic or bad?</i>（api ＋ vā：是……还是……？）</td></tr>
 <tr><td>有呼格 → 呼格后面</td><td><span class="dvi">शूराः नराः अपि सिंहौ वने पश्यथ ।</span> śūrāḥ narāḥ <b>api</b> siṃhau vane paśyatha（Ch. 6 #12）<br><i>O heroic men, do you see the two lions in the forest?</i></td></tr>

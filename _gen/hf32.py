@@ -3,7 +3,7 @@
 # 每个形式：(IAST, 语法, 中文, 英文, 是否出现在 2025 期末)
 from translit import dev
 HF=[
-('bāla',[('bālaḥ','主·单','孩子','the child',0),('bālau','主/宾/呼·双','两个孩子；孩子俩啊','the two children; O two boys',1),('bālāḥ','主·复','孩子们','the children',0),('bālasya','属·单','孩子的','the child’s',0),('bālaiḥ','具·复','和孩子们（saha）','with the children',1)],12,'梵译英1、英译梵1',14),
+('bāla',[('bālaḥ','主·单','孩子','the child',0),('bālau','主/宾/呼·双','两个孩子；孩子俩啊','the two children; children (du.)! (voc.)',1),('bālāḥ','主·复','孩子们','the children',0),('bālasya','属·单','孩子的','the child’s',0),('bālaiḥ','具·复','和孩子们（saha）','with the children',1)],12,'梵译英1、英译梵1',14),
 ('ca',[],9,'梵译英3、英译梵1',13),
 ('aśva',[('aśvaḥ','主·单','马','the horse',0),('aśvāḥ','主·复','马（复）','the horses',0),('aśvān','宾·复','马（复，宾语）','the horses (obj.)',0),('aśvābhyām','具·双','和两匹马','with the two horses',0),('aśvau','宾·双','两匹马（宾语）','the two horses (obj.)',1),('aśvānām','属·复','马（复）的','of the horses',1),('aśve → aśveṣu','处 单→复（改数）','在马上 → 在马（复）上','on the horse → on the horses',1)],7,'梵译英1、英译梵1、改数1',10),
 ('mitra',[('mitram','主/宾·单','朋友','the friend',1),('mitrāṇi','主/宾·复','朋友们','the friends',1),('mitrasya','属·单','朋友的','the friend’s',0),('mitreṇa','具·单','和朋友','with the friend',1),('mitre','主·双','两个朋友','the two friends',1),('mitraiḥ → mitreṇa','具 复→单（改数）','和朋友们 → 和朋友','with the friends → with the friend',1)],5,'梵译英2、英译梵1、改数1',9),

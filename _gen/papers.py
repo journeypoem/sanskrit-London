@@ -25,26 +25,26 @@ def papers(W,WI,T):
             h+=f'<li>{W(gd,gi)} → {task}'+ans(label,W(ad,ai)+(f'<small class="mu">{note}</small>' if note else ''))+'</li>'
         return h+'</ol>'
     A('<section id="papers"><h2>模块七　往年真题<small>Module 7 · Past papers with answers (answers folded)</small></h2>')
-    A('<p class="note">建议做法：限时完成整套，再逐题点开答案核对。<span class="tag t-off">老师答案</span>来自 Moodle 上老师发布的答案；<span class="tag t-chk">参考答案</span>是我写的，老师没有发布官方答案。</p>')
+    A('<p class="note">建议做法：限时完成整套，再逐题点开答案核对。<span class="tag t-off">老师答案</span>全部来自老师在 Moodle 发布的答案（2025 年期末的 Correction Sheet 于 2026-12-06 发布）。</p>')
 
     # ---- 7.1 2025 final ----
-    OK='显示参考答案（非官方）'
-    A('<div class="card"><h3 style="margin-top:0">7.1　2025 年期末考试（Second In-Class Test, 8 Dec 2025, 60 分钟） <span class="tag t-chk">参考答案</span></h3>')
-    A('<p><small>与今年期末同类型，最重要的一套。Moodle 上未发布答案，以下为参考答案，可在复习课上请老师确认。</small></p>')
+    OK='显示老师答案'
+    A('<div class="card"><h3 style="margin-top:0">7.1　2025 年期末考试（Second In-Class Test, 8 Dec 2025, 60 分钟） <span class="tag t-off">老师答案</span></h3>')
+    A('<p><small>答案来源：<b>Correction Sheet: 2025 In-Class Test S1A</b>（Moodle Week 10，2026-12-06 发布）。<b>注意</b>：老师说明去年的结构和今年不同（3 句英译梵，改数只考名词），这套只用来练习，不要当作今年的模板。老师还说明：考试时不用写转写，也不用分析句子，答案里的转写和分析只供复习。</small></p>')
     A(trans_part('Part 1　梵译英 Translate into English（46 分）',[
       (W('बालौ किं नगराणि वर्धयथः सिंहान् च नगराणि प्रति द्रावयथः ।','bālau kiṃ nagarāṇi vardhayathaḥ siṃhān ca nagarāṇi prati drāvayathaḥ.')+'<small class="mu">16 分</small>',
-       '<p><i>O two boys, why do you make the cities grow and drive the lions towards the cities?</i></p><small class="mu">逐词分析见下方。bālau 为呼格双数（动词第二人称双数）。</small>'),
+       '<p><i>Children (du.), why are you (du.) making the cities grow and chasing the lions towards the cities?</i></p><p><small>Also accepted: <i>Children (du.), are you (du.) making the cities grow and chasing the lions towards the cities?</i>（kiṃ 作一般疑问标记）</small></p><small class="mu">bālau 呼格双数；kiṃ 译“why?”——两个并列动词 vardhayathaḥ、drāvayathaḥ 已各有宾语（nagarāṇi、siṃhān），所以 kiṃ 不能是“what?”；vardhayathaḥ 是 √vṛdh 的使役，第二人称双数；drāvayathaḥ 是 √dru 的使役（make … run, chase）；nagarāṇi prati 宾格复数 ＋ prati，注意卷舌 ṇ。逐词分析见下方。</small>'),
       (W('ईश्वराः अपि पापान् क्षत्रियान् युद्धेषु पातयथ मित्राणि च स्मरथ ।','īśvarāḥ api pāpān kṣatriyān yuddheṣu pātayatha mitrāṇi ca smaratha.')+'<small class="mu">15 分</small>',
-       '<p><i>Masters, do you make the evil warriors fall in the battles and remember your friends?</i></p><small class="mu">īśvarāḥ 为呼格复数；api 表示一般疑问。</small>'),
+       '<p><i>Masters, do you bring down the evil warriors in the fights and remember [your] friends?</i></p><small class="mu">īśvarāḥ 呼格复数；api 标记一般疑问，放在呼格后；pāpān kṣatriyān 阳性宾格复数，形容词与名词一致；yuddheṣu 处格复数 in the fights；pātayatha 是 √pat 的使役，第二人称复数（make … fall, bring down）。</small>'),
       (W('देव मित्रम् अश्वौ पश्यति वनं च नयति इति बोधामि ।','deva mitram aśvau paśyati vanaṃ ca nayati iti bodhāmi.')+'<small class="mu">15 分</small>',
-       '<p><i>O god, I understand that the friend sees the two horses and leads [them] to the forest.</i></p><small class="mu">deva 呼格单数；mitram 中性主格单数，作 paśyati、nayati 的主语；aśvau 宾格双数；vanam 宾格（去向）；iti 结束 bodhāmi 的内容。</small>')],OK))
+       '<p><i>O god, I understand that the friend sees the two horses and leads [them] to the forest.</i></p><small class="mu">deva 呼格单数；mitram 中性主格单数，作 paśyati、nayati 的主语；aśvau 宾格双数；vanaṃ 宾格单数，nayati 的去向；宾语“它们”（两匹马）省略；iti 结束的从句是 bodhāmi（我知道）的内容。</small>')],OK))
     A(trans_part('Part 2　英译梵 Translate into Sanskrit（写天城体，42 分）',[
       ('The gods remember the virtues of the horses and are happy.<small class="mu">12 分</small>',
        W('देवाः अश्वानां गुणान् स्मरन्ति हृष्यन्ति च ।','devāḥ aśvānāṃ guṇān smaranti hṛṣyanti ca.')+'<small class="mu">aśvānām 属格复数，在辅音前写作 -ṃ；guṇān 阳性宾格复数。</small>'),
       ('The two friends understand that you (singular) are entering the house of the hero with the children.<small class="mu">15 分</small>',
-       W('शूरस्य गृहं बालैः सह विशसि इति मित्रे बोधतः ।','śūrasya gṛhaṃ bālaiḥ saha viśasi iti mitre bodhataḥ.')+'<small class="mu">引语“你进入……”放在 iti 前；mitra 是中性，“两个朋友”主格双数为 mitre；bālaiḥ saha 具格复数 + saha。</small>'),
+       W('मित्रे शूरस्य गृहं बालैः सह विशसि इति बोधतः ।','mitre śūrasya gṛhaṃ bālaiḥ saha viśasi iti bodhataḥ.')+'<small class="mu">亦可（老师答案的第二种）：शूरस्य गृहं बालैः सह विशसि इति मित्रे बोधतः । śūrasya gṛhaṃ bālaiḥ saha viśasi iti mitre bodhataḥ.<br>mitre 中性主格双数（mitra 是中性），动词第三人称双数 bodhataḥ；iti 结束的从句是两个朋友知道的内容，从句动词 viśasi 第二人称单数；gṛhaṃ 宾格单数，viśasi 的去向；bālaiḥ saha 具格复数 ＋ saha。</small>'),
       ('Is the evil king making fruits fall from the trees in the field?<small class="mu">15 分</small>',
-       W('अपि पापः नृपः क्षेत्रे वृक्षेभ्यः फलानि पातयति ।','api pāpaḥ nṛpaḥ kṣetre vṛkṣebhyaḥ phalāni pātayati.')+'<small class="mu">api 一般疑问；vṛkṣebhyaḥ 从格复数；kṣetre 处格单数；pātayati 使役。</small>')],OK))
+       W('अपि पापः नृपः क्षेत्रे वृक्षेभ्यः फलानि पातयति ।','api pāpaḥ nṛpaḥ kṣetre vṛkṣebhyaḥ phalāni pātayati.')+'<small class="mu">api 标记一般疑问（<b>写 kiṃ 也接受</b>）；pāpaḥ nṛpaḥ 阳性主格单数，形容词与名词一致；kṣetre 处格单数；vṛkṣebhyaḥ 从格复数；phalāni 宾格复数，pātayati（√pat 使役，第三人称单数）的宾语。<b>其他词序也接受</b>。</small>')],OK))
     A(tf_part('Part 3　改数 Transformation: same case, different number（12 分）',[
       (('मित्रैः','mitraiḥ'),'单数 singular',('मित्रेण','mitreṇa'),'中性具格复数 → 单数；卷舌化'),
       (('नगरस्य','nagarasya'),'复数 plural',('नगराणाम्','nagarāṇām'),'中性属格单数 → 复数；卷舌化'),

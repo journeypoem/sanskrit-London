@@ -18,7 +18,6 @@ def collect(W,WI):
     for kind in ('s2e','e2s'):
         for name,tag,title,items,label in P.PARTS[kind]:
             pname=name.split('（')[0]
-            if kind=='e2s' and '期末' in pname: continue   # 2025 期末英译梵只有我写的参考答案，不作依据
             part='梵译英' if kind=='s2e' else '英译梵'
             for k,it in enumerate(items,1):
                 h=it[0] if kind=='s2e' else it[1]

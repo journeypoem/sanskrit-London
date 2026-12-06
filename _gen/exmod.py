@@ -23,7 +23,7 @@ WILL=' <span class="tag t-new">★ 老师说会考（12-03）</span>'
 RAK=' <span class="tag t-off">老师说明：rakṣati 不考（12-03）</span>'
 EMT=' <span class="tag t-new">老师课上强调（12-03）</span>'
 LEGEND=('<p class="note"><b>出处标记</b>：'+SRC('真题','往年考试原题')+'　'+SRC('教材练习','CIS 课本练习，老师布置')+'　'+SRC('老师材料','老师的复习包')+'<br>'
-        '<b>答案标记</b>：<span class="tag t-off">老师答案</span> 老师在 Moodle 发布；<span class="tag t-chk">参考答案</span> 我写的，老师没有发布答案（只有 2025 年期末卷）。答案都折叠在“显示答案”里。</p>')
+        '<b>答案标记</b>：<span class="tag t-off">老师答案</span> 全部是老师在 Moodle 发布的答案（2025 年期末答案 2026-12-06 发布）。答案都折叠在“显示答案”里。</p>')
 
 def cnt(entries): return sum(len(e[3]) for e in entries)
 def summary(rows):

@@ -60,7 +60,7 @@ def indsec(W,WI):
     # 借中英文
     o.append('<h4>借中文、英文来记</h4><ul>'
       '<li><b>na、tu ＝ 中文“不”“却”</b>：atra viśati tatra <b>tu na</b> gacchati ＝ 这里进，那里<b>却不</b>去（2026 期中老师答案）。唯一不同：分句以 na 开头时说 <b>na tu</b>（“不却”）。</li>'
-      '<li><b>api、kim ＝ 英文 Do、Why</b>：英文译句里 Do / Why 在哪，api / kim 就在哪；呼格在前时英文也是 <i>Masters, do you …? / O two boys, why …?</i></li>'
+      '<li><b>api、kim ＝ 英文 Do、Why</b>：英文译句里 Do / Why 在哪，api / kim 就在哪；呼格在前时英文也是 <i>Masters, do you …? / Children (du.), why …?</i></li>'
       '<li><b>iti ＝ 文言“云”</b>：放在引语后面，然后才接“知道 / 想”。</li>'
       '<li><b>ca、vā ＝ 中文列举末尾的“等”</b>：挂在第二项后面，不像英文 and / or 夹在中间。</li></ul>')
     o.append('<p class="note"><b>口诀</b>：问头不贴动，但字坐第二；和或跟在后，iti 把门关；呼格先开口，问号往后让。</p>')

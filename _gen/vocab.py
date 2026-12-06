@@ -72,7 +72,7 @@ def vocab(W,WI,T,F):
 <p><b>一、不用背新表</b>：5 个形容词都是 a 词干——修饰<b>阳性</b>名词按 <b>deva 表</b>变，修饰<b>中性</b>名词按 <b>vana 表</b>变（表 2.1）。阴性需要 ā 词干表（CIS ch. 9），不在期末范围内 <span class="tag t-inf">推断</span>。</p>
 <p><b>二、三步</b>：① 看名词的性、数、格；② 形容词用同一张表（m. → deva，n. → vana）；③ 放进同一个格子。</p>
 <div class="wrap"><table><tr><th>短语</th><th>名词</th><th>形容词</th><th>出处</th></tr>
-<tr><td><span class="dvi">पापः नृपः</span> pāpaḥ nṛpaḥ<br><small class="mu">邪恶的国王（主语）</small></td><td>nṛpa 阳性·单数·主格</td><td>pāpa → <b>pāpaḥ</b></td><td>2025 期末英译梵第 3 题（参考答案）</td></tr>
+<tr><td><span class="dvi">पापः नृपः</span> pāpaḥ nṛpaḥ<br><small class="mu">邪恶的国王（主语）</small></td><td>nṛpa 阳性·单数·主格</td><td>pāpa → <b>pāpaḥ</b></td><td>2025 期末英译梵第 3 题（老师答案）</td></tr>
 <tr><td><span class="dvi">पापान् क्षत्रियान्</span> pāpān kṣatriyān<br><small class="mu">邪恶的武士们（宾语）</small></td><td>kṣatriya 阳性·复数·宾格</td><td>pāpa → <b>pāpān</b></td><td>2025 期末梵译英第 2 题</td></tr>
 <tr><td><span class="dvi">पापानां नराणाम्</span> pāpānāṃ narāṇām<br><small class="mu">邪恶的人们的</small></td><td>nara 阳性·复数·属格</td><td>pāpa → <b>pāpānām</b></td><td>Ch. 6 Ex. 4 第 16 句</td></tr>
 <tr><td><span class="dvi">शूराः नराः</span> śūrāḥ narāḥ<br><small class="mu">勇敢的人们啊</small></td><td>nara 阳性·复数·呼格</td><td>śūra → <b>śūrāḥ</b></td><td>Ch. 6 Ex. 4 第 12 句</td></tr>
@@ -112,7 +112,7 @@ def vocab(W,WI,T,F):
 <div class="wrap"><table><tr><th></th><th>作形容词</th><th>作名词</th></tr>
 <tr><td>性</td><td>跟着所修饰的名词（阳性或中性）</td><td>固定：śūra 阳性；sukha、duḥkha 中性</td></tr>
 <tr><td>例</td><td>śūrāḥ narāḥ 勇敢的人们</td><td>śūraḥ 英雄；sukham 快乐</td></tr></table></div>
-<p><b>考试材料中的例子</b>：<b>śūrau</b> yuddhāt mitraṃ bharataḥ（Ch. 6 Ex. 4 第 7 句）——阳性·主格·双数“两个英雄”，官方答案 <i>The two heroes carry their friend from the fight.</i>；… <b>śūrasya</b> gṛhaṃ …（2025 期末英译梵第 2 题，参考答案）——阳性·属格·单数“英雄的”。</p>
+<p><b>考试材料中的例子</b>：<b>śūrau</b> yuddhāt mitraṃ bharataḥ（Ch. 6 Ex. 4 第 7 句）——阳性·主格·双数“两个英雄”，官方答案 <i>The two heroes carry their friend from the fight.</i>；… <b>śūrasya</b> gṛhaṃ …（2025 期末英译梵第 2 题，老师答案的第二种词序）——阳性·属格·单数“英雄的”。</p>
 <div class="wrap"><table><tr><th>格</th><th>śūra（m. 英雄）</th><th>sukha（n. 快乐）</th></tr>
 <tr><td>主格单数</td><td><span class="dvi">शूरः</span> śūraḥ</td><td><span class="dvi">सुखम्</span> sukham</td></tr>
 <tr><td>宾格单数</td><td><span class="dvi">शूरम्</span> śūram</td><td><span class="dvi">सुखम्</span> sukham</td></tr>
