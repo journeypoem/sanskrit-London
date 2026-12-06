@@ -22,6 +22,8 @@ EMPH={5,6,7,8}
 WILL=' <span class="tag t-new">★ 老师说会考（12-03）</span>'
 RAK=' <span class="tag t-off">老师说明：rakṣati 不考（12-03）</span>'
 EMT=' <span class="tag t-new">老师课上强调（12-03）</span>'
+WED={1,2,3,4,8,9,10}
+WEDT=' <span class="tag" style="background:#c0392b;color:#fff">★ 周三课上练 · 英译梵重点（12-06）</span>'
 LEGEND=('<p class="note"><b>出处标记</b>：'+SRC('真题','往年考试原题')+'　'+SRC('教材练习','CIS 课本练习，老师布置')+'　'+SRC('老师材料','老师的复习包')+'<br>'
         '<b>答案标记</b>：<span class="tag t-off">老师答案</span> 全部是老师在 Moodle 发布的答案（2025 年期末答案 2026-12-06 发布）。答案都折叠在“显示答案”里。</p>')
 
@@ -235,13 +237,15 @@ def ex_e2s(W):
 from rank import ranked
 MOD25=' <span class="tag t-chk">2025 期末原型</span>'
 ORDER_NOTE=('<p class="note"><b>排序</b>：34 句按重要性从高到低统一编号。① <span class="tag t-new">★ 老师说会考</span>（Ch. 7 第 9 句）→ '
-  '② <span class="tag t-new">老师课上强调</span>（附加句第 5–8 句，按原顺序）→ ③ <span class="tag t-chk">2025 期末原型</span>（2025 年期末题目改编自这些句子，见 5.3 表 5.3）→ '
+  '② <span class="tag" style="background:#c0392b;color:#fff">★ 周三课上练 · 英译梵重点</span>（附加句第 1、2、3、4、8、9、10 句，按原顺序。<span class="tag t-new">12-06 更新</span> 老师在 Moodle Week 10 指定周三课上把这 7 句译成梵语，并说期末英译梵只用词汇表的词、和复习包句子<b>非常像</b>）→ '
+  '<span class="tag t-new">老师课上强调</span>（附加句第 5–7 句，12-03）→ ③ <span class="tag t-chk">2025 期末原型</span>（2025 年期末题目改编自这些句子，见 5.3 表 5.3）→ '
   '④ 其余按包含的常考句型数（表 5.2）、再按“高频词合计”排序。“高频词合计”＝句中每个词在复习包和 2025 期末里出现次数之和（表 5.1 的“合计”），越大说明句子里的词越常考。'
   '每句标题后写原出处（如 Ch. 7 #9），下面一行是排序依据。</p>')
 def _tags(ch,n):
     t=''
     if (ch,n)==('Ch. 7',9): t+=WILL
-    elif ch=='附加' and n in EMPH: t+=EMT
+    if ch=='附加' and n in WED: t+=WEDT
+    if ch=='附加' and n in EMPH: t+=EMT
     if ch=='Ch. 7': t+=(' <span class="tag t-off">课上讲过</span>' if n in CLASS7 else '')
     return t
 def ex_s2e(W):
@@ -272,11 +276,13 @@ def ex_e2s(W):
     o.append(f'<h3 id="ex-e2s-p">① 2025 年期末真题（{cnt(P.PARTS["e2s"])} 句）</h3>')
     o.append(paper_block(P.PARTS['e2s'],W,'e2s'))
     o.append(f'<h3 id="ex-rev">② 复习包句子反过来用（{len(RK)} 句，按重要性排序；老师没有指定方向） '+S('pack')+'</h3>')
+    o.append('<p class="note" style="border-left:4px solid #c0392b"><span class="tag t-new">12-06 更新</span> <span class="tag t-off">老师说明</span> 周三（12-09）两小时课全部练英译梵，要带复习包。要译的是附加句第 1、2、3、4、8、9、10 句（下面第 2–8 号，标 ★ 周三课上练）。老师原话的意思：<b>先自己译，再对照复习包</b>。</p>')
     o.append('<p class="note">复习包每句都是“天城体 ＋ IAST ＋ 老师英译”三行并排，没有写翻译方向。这里题目用老师的英文，答案用复习包的梵文原句。梵文词序比较自由，词序不同也可能对，关键看格、数、人称。</p>'+ORDER_NOTE)
     o.append('<ol>')
     for k,ch,r,note in RK:
         n,i,w,en,zh,nt=r
-        o.append(f'<li value="{k}"><small class="mu">{ch} #{n}</small>{_tags(ch,n)} {en}<br><small class="mu">排序依据：{note}</small><details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
+        alt=('<br><small class="mu">周三课上（Moodle）的英文写法：<i>The child thinks that happiness comes from knowledge.</i></small>' if (ch,n)==('附加',2) else '')
+        o.append(f'<li value="{k}"><small class="mu">{ch} #{n}</small>{_tags(ch,n)} {en}{alt}<br><small class="mu">排序依据：{note}</small><details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
     o.append('</ol>')
     o.append(f'<details><summary>复习包没收的 {len(O6)+len(O7)} 句（非重点，点开）</summary><ol>')
     for n,i,w,en,zh,note in O6+O7:

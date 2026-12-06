@@ -29,11 +29,12 @@ def ranked():
             if r[0] in out: continue
             key=(ch,r[0]); P,f=_pats(r)
             if key==('Ch. 7',9): tier,why=0,[]
-            elif ch=='附加' and r[0] in (5,6,7,8): tier,why=1,[]
+            elif ch=='附加' and r[0] in (1,2,3,4,8,9,10): tier,why=1,[]   # 12-06：周三课上要练的 7 句
+            elif ch=='附加' and r[0] in (5,6,7): tier,why=1.5,[]
             elif key in MODEL: tier,why=2,[]
             else: tier,why=3,[]
             if key in MODEL: why.append('2025 期末'+MODEL[key]+'的原型')
-            rows.append((tier,(r[0] if tier==1 else -len(P)),(0 if tier==1 else -f),ch,r,P,f,why))
+            rows.append((tier,(r[0] if tier in (1,1.5) else -len(P)),(0 if tier in (1,1.5) else -f),ch,r,P,f,why))
     rows.sort(key=lambda x:(x[0],x[1],x[2]))
     out=[]
     for k,(tier,_,_,ch,r,P,f,why) in enumerate(rows,1):
