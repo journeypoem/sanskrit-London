@@ -246,11 +246,14 @@ def W10NOTE(dir_):
       '答案来源：Ch. 6 #18 用老师的 <i>Chapter 6: Sentences and Key</i>；Ch. 7 #2、8、10 用 Ruppel 的 <i>Key to the Exercises</i>（老师在 Week 9 发布）。'
       '这 4 句含词汇表外的词 iha、pūjayati、rakṣati、jayati；老师说英译梵只用词汇表的词，所以它们更可能出现在'+dir_+'。</p>')
 MOD25=' <span class="tag t-chk">2025 期末原型</span>'
-ORDER_NOTE=('<p class="note"><b>排序</b>：34 句按重要性从高到低统一编号。① <span class="tag t-new">★ 老师说会考</span>（Ch. 7 第 9 句）→ '
-  '② <span class="tag" style="background:#c0392b;color:#fff">★ 周三课上练 · 英译梵重点</span>（附加句第 1、2、3、4、8、9、10 句，按原顺序。<span class="tag t-new">12-06 更新</span> 老师在 Moodle Week 10 指定周三课上把这 7 句译成梵语，并说期末英译梵只用词汇表的词、和复习包句子<b>非常像</b>）→ '
-  '<span class="tag t-new">老师课上强调</span>（附加句第 5–7 句，12-03）→ ③ <span class="tag t-chk">2025 期末原型</span>（2025 年期末题目改编自这些句子，见 5.3 表 5.3）→ '
+ORDER_NOTE=('<p class="note"><b>排序（梵译英，保留 12-04 的原排序）</b>：34 句按重要性从高到低统一编号。① <span class="tag t-new">★ 老师说会考</span>（Ch. 7 第 9 句）→ '
+  '② <span class="tag t-new">老师课上强调</span>（附加句第 5–8 句，按原顺序）→ ③ <span class="tag t-chk">2025 期末原型</span>（2025 年期末题目改编自这些句子，见 5.3 表 5.3）→ '
   '④ 其余按包含的常考句型数（表 5.2）、再按“高频词合计”排序。“高频词合计”＝句中每个词在复习包和 2025 期末里出现次数之和（表 5.1 的“合计”），越大说明句子里的词越常考。'
-  '每句标题后写原出处（如 Ch. 7 #9），下面一行是排序依据。</p>')
+  '周三课上练的 7 句在这里只加标签 <span class="tag" style="background:#c0392b;color:#fff">★ 周三课上练</span>，位置不变。'
+  '<span class="tag t-new">12-06 说明</span> 模块八英译梵的排序和这里不同（周三 7 句排第 1–7），所以两个模块的编号不一样，请按括号里的原出处对照。</p>')
+ORDER_NOTE_E2S=('<p class="note"><b>排序（英译梵，12-06 调整）</b>：① <span class="tag" style="background:#c0392b;color:#fff">★ 周三课上练 · 英译梵重点</span>（附加句第 1、2、3、4、8、9、10 句，按原顺序，第 1–7 号。老师在 Moodle Week 10 指定周三课上把这 7 句译成梵语，并说期末英译梵只用词汇表的词、和复习包句子<b>非常像</b>）→ '
+  '② <span class="tag t-new">★ 老师说会考</span>（Ch. 7 第 9 句，第 8 号）→ ③ <span class="tag t-new">老师课上强调</span>（附加句第 5–7 句，12-03）→ ④ <span class="tag t-chk">2025 期末原型</span> → ⑤ 其余按常考句型数、高频词合计排序（同模块七）。'
+  '模块七梵译英保留原排序，所以两个模块编号不同，请按括号里的原出处对照。</p>')
 def _tags(ch,n):
     t=''
     if (ch,n)==('Ch. 7',9): t+=WILL
@@ -259,7 +262,7 @@ def _tags(ch,n):
     if ch=='Ch. 7': t+=(' <span class="tag t-off">课上讲过</span>' if n in CLASS7 else '')
     return t
 def ex_s2e(W):
-    P6,P7,O6,O7=_plan('s2e'); RK=ranked()
+    P6,P7,O6,O7=_plan('s2e'); RK=ranked('s2e')
     R=prow('s2e')+[(SRC('老师材料','复习包 34 句（按重要性排序）'),len(RK))]
     N=sum(n for _,n in R)
     o=[f'<section id="sentences"><h2>模块七　梵译英（共 {N} 句）<small>Module 7 · Sanskrit → English (exam Part 1)</small></h2>',
@@ -278,7 +281,7 @@ def ex_s2e(W):
     o.append('</section>')
     return ''.join(o)
 def ex_e2s(W):
-    P6,P7,O6,O7=_plan('e2s'); RK=ranked()
+    P6,P7,O6,O7=_plan('e2s'); RK=ranked('e2s')
     R=prow('e2s')+[(SRC('老师材料','复习包 34 句 · 反过来用（按重要性排序）'),len(RK))]
     N=sum(n for _,n in R)
     o=[f'<section id="ex-e2s"><h2>模块八　英译梵（共 {N} 句）<small>Module 8 · English → Sanskrit (exam Part 2)</small></h2>',
@@ -286,8 +289,8 @@ def ex_e2s(W):
     o.append(f'<h3 id="ex-e2s-p">① 2025 年期末真题（{cnt(P.PARTS["e2s"])} 句）</h3>')
     o.append(paper_block(P.PARTS['e2s'],W,'e2s'))
     o.append(f'<h3 id="ex-rev">② 复习包句子反过来用（{len(RK)} 句，按重要性排序；老师没有指定方向） '+S('pack')+'</h3>')
-    o.append('<p class="note" style="border-left:4px solid #c0392b"><span class="tag t-new">12-06 更新</span> <span class="tag t-off">老师说明</span> 周三（12-09）两小时课全部练英译梵，要带复习包。要译的是附加句第 1、2、3、4、8、9、10 句（下面第 2–8 号，标 ★ 周三课上练）。老师原话的意思：<b>先自己译，再对照复习包</b>。</p>')
-    o.append('<p class="note">复习包每句都是“天城体 ＋ IAST ＋ 老师英译”三行并排，没有写翻译方向。这里题目用老师的英文，答案用复习包的梵文原句。梵文词序比较自由，词序不同也可能对，关键看格、数、人称。</p>'+ORDER_NOTE)
+    o.append('<p class="note" style="border-left:4px solid #c0392b"><span class="tag t-new">12-06 更新</span> <span class="tag t-off">老师说明</span> 周三（12-09）两小时课全部练英译梵，要带复习包。要译的是附加句第 1、2、3、4、8、9、10 句（下面第 1–7 号，标 ★ 周三课上练）。老师原话的意思：<b>先自己译，再对照复习包</b>。</p>')
+    o.append('<p class="note">复习包每句都是“天城体 ＋ IAST ＋ 老师英译”三行并排，没有写翻译方向。这里题目用老师的英文，答案用复习包的梵文原句。梵文词序比较自由，词序不同也可能对，关键看格、数、人称。</p>'+ORDER_NOTE_E2S)
     o.append('<ol>')
     for k,ch,r,note in RK:
         n,i,w,en,zh,nt=r
