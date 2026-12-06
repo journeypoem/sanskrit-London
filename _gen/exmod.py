@@ -87,7 +87,7 @@ def ex_s2e(W):
     o.append('<h3>7.3　Chapter 7, Exercise 7（'+str(len(CH7))+' 句） '+S('ex7','key')+'</h3><p>'+SRC('教材练习','CIS ch. 7 Ex. 7，pp. 78–79（考试范围）')+'</p>')
     o.append('<p class="note">标 <span class="tag t-off">课上讲过</span> 的是老师在 Week 9 列出、课上逐句讲过的 7 句（第 1–4、8–10 句）。</p>')
     for n,i,w,en,zh,note in CH7:
-        tag=(' <span class="tag t-off">课上讲过</span>' if n in CLASS7 else '')+(OUT if n in PACK_OUT7 else '')+(RAK if n==8 else '')+(WILL if n==9 else '')
+        tag=(' <span class="tag t-off">课上讲过</span>' if n in CLASS7 else '')+(RAK if n==8 else '')+(WILL if n==9 else '')
         o.append(card(n,i,w,en,zh,note,tag))
     o.append('<h3 id="addsent">7.4　复习包附加句（'+str(len(ADD))+' 句） <span class="tag t-new">2026-12-02 新增</span> '+S('pack','w9')+'</h3><p>'+SRC('老师材料','Final Exam Revision Pack 第 4 部分 Additional sentences（第 5–7 句改编自 Coulson）')+'</p>')
     o.append('<p class="note">Week 9 第二节课逐句翻译。词全部来自期末词汇表。</p>')
@@ -128,12 +128,12 @@ def exmods(W,WI,T):
 
 # ===== 2026-12-03 重组：每个题型 = ① 真题 ＋ ② 复习包（Final Exam Revision Pack）=====
 def _ch7_tag(n):
-    return (' <span class="tag t-off">课上讲过</span>' if n in CLASS7 else '')+(OUT if n in PACK_OUT7 else '')+(RAK if n==8 else '')+(WILL if n==9 else '')
+    return (' <span class="tag t-off">课上讲过</span>' if n in CLASS7 else '')+(RAK if n==8 else '')+(WILL if n==9 else '')
 def _plan(kind):
     P6=[r for r in CH6 if r[0] not in PACK_OUT6]; P7=[r for r in CH7 if r[0] not in PACK_OUT7]
     O6=[r for r in CH6 if r[0] in PACK_OUT6]; O7=[r for r in CH7 if r[0] in PACK_OUT7]
     return P6,P7,O6,O7
-STRUCT=('<p class="note"><b>本模块结构</b>：① 真题（标明哪份卷子、第几部分）；② 老师复习包 <i>Final Exam Revision Pack</i> 里对应的题目。老师 12 月 3 日课上说复习包就是全部重点。复习包没收的几句放在最后的折叠栏里，非重点。</p>')
+STRUCT=('<p class="note"><b>本模块结构</b>：① 真题（标明哪份卷子、第几部分）；② 老师复习包 <i>Final Exam Revision Pack</i> 里对应的题目。老师 12 月 3 日课上说复习包就是全部重点。<span class="tag t-new">12-06 更新</span> ③ Week 10 页面写明的课本练习里、复习包没收的 4 句（原来折叠为非重点，现在单独列出）。</p>')
 
 def ex_form(W):
     R=prow('tf'); N=sum(n for _,n in R)
@@ -143,10 +143,11 @@ def ex_form(W):
     o.append(f'<h3 id="ex-tf">① 真题（{cnt(P.PARTS["tf"])} 题：名词 6 ＋ 动词 18）</h3>')
     o.append('<p class="note">2025 年期末考名词（同一个格，换数）；三份期中卷考动词（人称不变，只换数）。</p>')
     o.append(paper_block(P.PARTS['tf'],W,'tf'))
-    o.append('<h3>② 老师复习材料里的变换例题</h3>'
-      '<p>'+SRC('老师材料','Revision for First In-Class Test')+' 讲义末尾 <i>Exercise on form transformation</i>：<i>Change number for a given form, using verbs from the list in this handout.</i> 老师只给了两个例子：</p><ol>'
+    o.append('<h3>② 期中考试（First In-Class Test）复习讲义里的变换例题</h3>'
+      '<p class="note"><b>注意</b>：这是老师为<b>期中考试</b>（2026-10-29）发的复习讲义 <i>Revision for First In-Class Test</i>（Moodle Week 3），不是期末复习包。两个例题里，<b>गच्छावः → गच्छामि 就是 2026 年期中补考 Part 3 的原题</b>（见上面 ① 真题）；गच्छति → गच्छन्ति 只是讲义里的例子，期中卷没有考。</p>'
+      '<p>'+SRC('老师材料','Revision for First In-Class Test（期中复习讲义）')+' 讲义末尾 <i>Exercise on form transformation</i>：<i>Change number for a given form, using verbs from the list in this handout.</i> 老师只给了两个例子：</p><ol>'
       '<li>'+W('गच्छति','gacchati')+' → 复数 singular → plural'+'<details><summary>显示老师答案</summary>'+W('गच्छन्ति','gacchanti')+'<small class="mu">3rd sg → 3rd pl</small></details></li>'
-      '<li>'+W('गच्छावः','gacchāvaḥ')+' → 单数 dual → singular'+'<details><summary>显示老师答案</summary>'+W('गच्छामि','gacchāmi')+'<small class="mu">1st du → 1st sg</small></details></li></ol>'
+      '<li>'+W('गच्छावः','gacchāvaḥ')+' → 单数 dual → singular'+'<details><summary>显示老师答案</summary>'+W('गच्छामि','gacchāmi')+'<small class="mu">1st du → 1st sg（＝ 2026 年期中补考 Part 3 原题）</small></details></li></ol>'
       '<p>'+SRC('老师材料','Final Exam Revision Pack')+' 期末复习包里<b>没有变换练习题</b>，只有做变换要用的表：现在时变位表（→ 表 1.1、1.2）和 a 词干变格表（→ 2.0 词尾总表、表 2.1），以及卷舌化形式（→ 表 2.2）。复习包词汇表里的 <b>24 个动词</b>（另有 4 个使役形式，→ 模块四）都可能被考，练习时任选一个形式，按表换数、换人称。</p>')
     o.append('<h3>③ 今年新增、往年没有真题的两种 <span class="tag t-new">12-06 更新</span></h3>'
       '<p class="note"><b>动词换人称</b>：人称变、数不变（或按题目同时变），查表 1.1 的词尾行。<b>名词、形容词换格</b>：数不变，按题目换到另一个格，查表 2.1a、2.1b，最后检查卷舌化。老师没有出过这两种的例题，这里只给方法，不自己出题。</p>')
@@ -170,10 +171,10 @@ def ex_s2e(W):
     o.append(f'<h4 id="addsent">附加句 Additional sentences（{len(ADD)} 句） '+S('pack','w9')+'</h4>')
     o.append('<p class="note">'+EMT+' 第 5–8 句老师 12 月 3 日课上特别强调：第 5–7 句是一组（普通句 → 两种使役句），第 8 句是“从哪里（从格）到哪里（宾格）”。</p>')
     for n,i,w,en,zh,note in ADD: o.append(card(n,i,w,en,zh,note,EMT if n in EMPH else ''))
-    o.append(f'<details><summary>复习包没收的 {len(O6)+len(O7)} 句（非重点，点开）</summary><p class="note">Ch. 6 第 18 句用老师的 <i>Chapter 6: Sentences and Key</i>；Ch. 7 第 2、8、10 句用 Ruppel 的 Key。含词汇表外的 iha、pūjayati、rakṣati、jayati。</p>')
-    for n,i,w,en,zh,note in O6: o.append(card(n,i,w,en,zh,note,OUT))
-    for n,i,w,en,zh,note in O7: o.append(card(n,i,w,en,zh,note,_ch7_tag(n)))
-    o.append('</details></section>')
+    o.append(f'<h3 id="ex-w10-s2e">③ Week 10 考试范围、复习包未收（{len(O6)+len(O7)} 句）</h3>'+W10NOTE('梵译英'))
+    for n,i,w,en,zh,note in O6: o.append(card(f'（来源：CIS Ch. 6 Ex. 4 #{n} · 老师 Chapter 6: Sentences and Key）',i,w,en,zh,note,W10OUT))
+    for n,i,w,en,zh,note in O7: o.append(card(f'（来源：CIS Ch. 7 Ex. 7 #{n} · Ruppel Key）',i,w,en,zh,note,W10OUT+_ch7_tag(n)))
+    o.append('</section>')
     return ''.join(o)
 
 def ex_e2s(W):
@@ -235,6 +236,15 @@ def ex_e2s(W):
 
 # ===== 2026-12-04：模块七、八 ② 复习包句子按重要性排序，统一编号 1–34 =====
 from rank import ranked
+def SRCL(ch,n):
+    return {'Ch. 6':f'（来源：复习包 · CIS Ch. 6 Ex. 4 #{n}）','Ch. 7':f'（来源：复习包 · CIS Ch. 7 Ex. 7 #{n}）','附加':f'（来源：复习包 · 附加句 #{n}）'}[ch]
+W10OUT=' <span class="tag t-new">Week 10 考试范围 · 复习包未收</span>'
+def W10NOTE(dir_):
+    return ('<p class="note" style="border-left:4px solid #c0392b"><span class="tag t-new">12-06 更新</span> <span class="tag t-off">老师说明 · Week 10 页面</span> '
+      'Moodle Week 10（Session 2）老师写明期末要复习的句子是：<i>exercise 4, pp. 62–63 (Chapter 6) and exercise 7, pp. 78–79 (Chapter 7)</i>。'
+      '复习包收了其中 24 句（已在 ②），<b>下面 4 句复习包没收，但在 Week 10 写明的范围里</b>，所以原来折叠为“非重点”的做法改掉，单独列出。'
+      '答案来源：Ch. 6 #18 用老师的 <i>Chapter 6: Sentences and Key</i>；Ch. 7 #2、8、10 用 Ruppel 的 <i>Key to the Exercises</i>（老师在 Week 9 发布）。'
+      '这 4 句含词汇表外的词 iha、pūjayati、rakṣati、jayati；老师说英译梵只用词汇表的词，所以它们更可能出现在'+dir_+'。</p>')
 MOD25=' <span class="tag t-chk">2025 期末原型</span>'
 ORDER_NOTE=('<p class="note"><b>排序</b>：34 句按重要性从高到低统一编号。① <span class="tag t-new">★ 老师说会考</span>（Ch. 7 第 9 句）→ '
   '② <span class="tag" style="background:#c0392b;color:#fff">★ 周三课上练 · 英译梵重点</span>（附加句第 1、2、3、4、8、9、10 句，按原顺序。<span class="tag t-new">12-06 更新</span> 老师在 Moodle Week 10 指定周三课上把这 7 句译成梵语，并说期末英译梵只用词汇表的词、和复习包句子<b>非常像</b>）→ '
@@ -260,12 +270,12 @@ def ex_s2e(W):
     o.append(f'<h3 id="ex-pack-s2e">② 复习包（{len(RK)} 句，按重要性排序） '+S('pack')+'</h3>'+ORDER_NOTE)
     for k,ch,r,note in RK:
         n,i,w,en,zh,nt=r
-        head=f'{k}　<small>{ch} #{n}</small>'
+        head=f'{k}　<small>{SRCL(ch,n)}</small>'
         o.append(card(head,i,w,en,zh,nt,_tags(ch,n)+f'<br><small class="mu">排序依据：{note}</small>'))
-    o.append(f'<details><summary>复习包没收的 {len(O6)+len(O7)} 句（非重点，点开）</summary><p class="note">Ch. 6 第 18 句用老师的 <i>Chapter 6: Sentences and Key</i>；Ch. 7 第 2、8、10 句用 Ruppel 的 Key。含词汇表外的 iha、pūjayati、rakṣati、jayati。</p>')
-    for n,i,w,en,zh,note in O6: o.append(card(n,i,w,en,zh,note,OUT))
-    for n,i,w,en,zh,note in O7: o.append(card(n,i,w,en,zh,note,_ch7_tag(n)))
-    o.append('</details></section>')
+    o.append(f'<h3 id="ex-w10-s2e">③ Week 10 考试范围、复习包未收（{len(O6)+len(O7)} 句）</h3>'+W10NOTE('梵译英'))
+    for n,i,w,en,zh,note in O6: o.append(card(f'（来源：CIS Ch. 6 Ex. 4 #{n} · 老师 Chapter 6: Sentences and Key）',i,w,en,zh,note,W10OUT))
+    for n,i,w,en,zh,note in O7: o.append(card(f'（来源：CIS Ch. 7 Ex. 7 #{n} · Ruppel Key）',i,w,en,zh,note,W10OUT+_ch7_tag(n)))
+    o.append('</section>')
     return ''.join(o)
 def ex_e2s(W):
     P6,P7,O6,O7=_plan('e2s'); RK=ranked()
@@ -282,10 +292,12 @@ def ex_e2s(W):
     for k,ch,r,note in RK:
         n,i,w,en,zh,nt=r
         alt=('<br><small class="mu">周三课上（Moodle）的英文写法：<i>The child thinks that happiness comes from knowledge.</i></small>' if (ch,n)==('附加',2) else '')
-        o.append(f'<li value="{k}"><small class="mu">{ch} #{n}</small>{_tags(ch,n)} {en}{alt}<br><small class="mu">排序依据：{note}</small><details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
+        o.append(f'<li value="{k}"><small class="mu">{SRCL(ch,n)}</small>{_tags(ch,n)} {en}{alt}<br><small class="mu">排序依据：{note}</small><details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
     o.append('</ol>')
-    o.append(f'<details><summary>复习包没收的 {len(O6)+len(O7)} 句（非重点，点开）</summary><ol>')
-    for n,i,w,en,zh,note in O6+O7:
-        o.append(f'<li>{en}{OUT}<details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
-    o.append('</ol></details></section>')
+    o.append(f'<h3 id="ex-w10-e2s">③ Week 10 考试范围、复习包未收（{len(O6)+len(O7)} 句）</h3>'+W10NOTE('梵译英而不是英译梵（这里仍列出，供反过来练）')+'<ol>')
+    for n,i,w,en,zh,note in O6:
+        o.append(f'<li><small class="mu">（来源：CIS Ch. 6 Ex. 4 #{n} · 老师 Chapter 6: Sentences and Key）</small>{W10OUT} {en}<details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
+    for n,i,w,en,zh,note in O7:
+        o.append(f'<li><small class="mu">（来源：CIS Ch. 7 Ex. 7 #{n} · Ruppel Key）</small>{W10OUT}{_ch7_tag(n)} {en}<details><summary>显示原句</summary><span class="dvi">{devsent(i)}</span><br><i>{i}.</i></details></li>')
+    o.append('</ol></section>')
     return ''.join(o)
