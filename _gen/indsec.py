@@ -19,7 +19,7 @@ ROWS=[
  ('eva','एव','只、正是','跟在<b>要强调的词</b>后；位置决定意思','vṛkṣe <b>eva</b> phalāni paśyāmi“只在树上”（Ch. 6 #17）'),
  ('iva','इव','像','跟在<b>比较对象</b>后，比较双方同格','bālāḥ <b>iva</b> priyāḥ（Ch. 6 #9）'),
  ('prati','प्रति','朝向（＋宾格）','跟在<b>宾格名词</b>后；修饰这个名词的词放在名词前：nṛpasya gṛhaṃ <b>prati</b>“朝国王的房子”','nagaraṃ <b>prati</b>（Ch. 6 #11）'),
- ('saha','सह','和……一起（＋具格）','跟在<b>具格名词</b>后；修饰语放在名词前：nṛpasya putraiḥ <b>saha</b>。具格单独也能表示“和……一起”，但<b>考试加 saha</b>（老师建议）','mitreṇa <b>saha</b>（Ch. 7 #5）'),
+ ('saha','सह','和……一起（＋具格）','跟在<b>具格名词</b>后；修饰语放在名词前：nṛpasya putraiḥ <b>saha</b>。具格单独也能表示“和……一起”，但<b>考试加 saha</b>（老师建议）','mitreṇa <b>saha</b>（Ch. 7 #5）<br><small class="mu">仅作了解（老师邮件里的长例）：<span class="dvi">शूरस्य नृपस्य पापैः पुत्रैः सह</span> śūrasya nṛpasya pāpaiḥ putraiḥ <b>saha</b>，<i>with the brave king’s evil sons</i>。形容词和名词保持一致：śūrasya 配 nṛpasya（阳性属格单数），pāpaiḥ 配 putraiḥ（阳性具格复数）。</small>'),
  ('iti','इति','（引语结束）','跟在<b>引语最后一个词</b>后；模板：“引语” iti ＋ 谁 ＋ 想／知道。iti 不是分号：前面的分句就是后面动词的内容，英文译成 <i>that</i> 从句','vedāt sukhaṃ bhavati <b>iti</b> bālaḥ cintayati（附加 #2）<br>siṃhāḥ aśvān prati dravanti <b>iti</b> bālāḥ paśyanti → <i>The children see that the lions are running towards the horses.</i>（老师邮件例句）')]),
 ('③ 动词前型','它贴在动词前吗？',[
  ('na','न','不','紧贴<b>动词前</b>；也常见 na tu ＋ 动词、na ca ＋ …','… vacanāni <b>na</b> smarati（Ch. 6 #13）'),
