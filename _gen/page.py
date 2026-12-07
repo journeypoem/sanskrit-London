@@ -12,7 +12,7 @@ CSS = r"""
   --sh-bg:#d9e6fa; --sh-fg:#1b4b93;
   --rx-bg:#fadcdc; --rx-fg:#a01e1e;
   --font-body:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI","Noto Sans",sans-serif;
-  --font-deva:"Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif;
+  --font-deva:"Tiro Devanagari Sanskrit","Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
@@ -100,7 +100,7 @@ def T(cap_zh, cap_en, head, rows, cls=''):
 
 out=[]
 o=out.append
-o('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sanskrit Language 1A 期末复习</title><style>'+CSS+'mark.hl{padding:0 1px;border-radius:2px;color:inherit;cursor:pointer}mark.hl-y{background:#fff176}mark.hl-g{background:#b9f6ca}mark.hl-p{background:#ffc1e3}#hl-bar{position:absolute;display:none;z-index:9999;background:#fff;border:1px solid #bbb;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.2);padding:4px}#hl-bar .hlb{border:1px solid #999;border-radius:4px;margin:0 2px;padding:3px 8px;font-size:13px;cursor:pointer;background:#fff}#hl-bar .hlb.hl-y{background:#fff176}#hl-bar .hlb.hl-g{background:#b9f6ca}#hl-bar .hlb.hl-p{background:#ffc1e3}#hl-panel{position:fixed;right:10px;bottom:10px;z-index:9998;background:rgba(255,255,255,.95);border:1px solid #ccc;border-radius:6px;padding:6px 8px;font-size:12px;line-height:1.6}#hl-panel button{font-size:12px;margin-right:4px;cursor:pointer}#hl-msg{color:#a33;max-width:14em}@media print{#hl-panel,#hl-bar{display:none}}</style></head><body>')
+o('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sanskrit Language 1A 期末复习</title><style>@font-face{font-family:"Tiro Devanagari Sanskrit";font-display:swap;src:url(data:font/woff2;base64,'+__import__('base64').b64encode(open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'tiro-deva-sanskrit.woff2'),'rb').read()).decode()+') format("woff2")}'+CSS+'mark.hl{padding:0 1px;border-radius:2px;color:inherit;cursor:pointer}mark.hl-y{background:#fff176}mark.hl-g{background:#b9f6ca}mark.hl-p{background:#ffc1e3}#hl-bar{position:absolute;display:none;z-index:9999;background:#fff;border:1px solid #bbb;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.2);padding:4px}#hl-bar .hlb{border:1px solid #999;border-radius:4px;margin:0 2px;padding:3px 8px;font-size:13px;cursor:pointer;background:#fff}#hl-bar .hlb.hl-y{background:#fff176}#hl-bar .hlb.hl-g{background:#b9f6ca}#hl-bar .hlb.hl-p{background:#ffc1e3}#hl-panel{position:fixed;right:10px;bottom:10px;z-index:9998;background:rgba(255,255,255,.95);border:1px solid #ccc;border-radius:6px;padding:6px 8px;font-size:12px;line-height:1.6}#hl-panel button{font-size:12px;margin-right:4px;cursor:pointer}#hl-msg{color:#a33;max-width:14em}@media print{#hl-panel,#hl-bar{display:none}}</style></head><body>')
 o('''<nav><div class="in"><span class="brand">梵文 1A 期末</span>
 <a href="#overview">概览</a><a href="#key">★ Key Learning</a><a href="#verbs">一 动词</a><a href="#nouns">二 名词</a><a href="#syntax">三 句法与解读</a><a href="#vocab">四 词汇</a><a href="#exam">五 应试</a><a href="#ex-form">六 变换</a><a href="#sentences">七 梵译英</a><a href="#ex-e2s">八 英译梵</a><a href="#links">九 网址</a><a href="#errors">十 错题集</a><a href="#extra">十一 扩充知识</a></div></nav><main>''')
 
