@@ -13,16 +13,16 @@ ROWS=[
  ('atra','अत्र','这里','多在句首或分句首（真题 5 次全是）；也可在句中','devaḥ <b>atra</b> vane iti bālaḥ bodhati（Ch. 6 #8）'),
  ('evam','एवम्','如此','句首；后接辅音写 evaṃ','<b>evaṃ</b> nṛpaḥ ślokān likhati（附加 #4）<br><small>记忆钩子（非考试材料）：如是我闻 ＝ <span class="dvi">एवं मया श्रुतम्</span> <b>evaṃ</b> mayā śrutam，“如是”就是 evaṃ，也在句首。</small>')]),
 ('② 跟班型','它跟在谁后面？',[
- ('ca','च','和','跟在被连接的<b>第二项的第一个词</b>后：第二项只有一个词时就在它后面；连接两个分句时跟在第二个分句的第一个词后。连接的两个名词格相同','naraḥ aśvaḥ <b>ca</b>（Ch. 6 #15）<br>… gṛhāṇi <b>ca</b> lumpanti（Ch. 6 #16）'),
- ('vā','वा','或','跟在<b>最后一个选项</b>后','śūrāṇi pāpāni <b>vā</b>（Ch. 6 #10）'),
- ('tu','तु','但','跟在<b>分句第一个词</b>后；分句以 na 开头就是 na tu','dūtaḥ <b>tu</b> duḥkham eva vindati（附加 #1）'),
+ ('ca','च','和','后置，<b>不能放在最前</b>：通常跟在被连接的<b>第二项的第一个词</b>后（第二项只有一个词时就在它后面；连接两个分句时跟在第二个分句的第一个词后），也可以更靠后（CIS）。连接的两个名词格相同','naraḥ aśvaḥ <b>ca</b>（Ch. 6 #15）<br>… gṛhāṇi <b>ca</b> lumpanti（Ch. 6 #16）'),
+ ('vā','वा','或','后置，<b>不能放在最前</b>：跟在<b>最后一个选项</b>后','śūrāṇi pāpāni <b>vā</b>（Ch. 6 #10）'),
+ ('tu','तु','但','后置：跟在<b>所在分句的第一个词</b>后（老师期中答案）。<b>na tu</b> gacchati、tatra <b>tu na</b> gacchati 都对','dūtaḥ <b>tu</b> duḥkham eva vindati（附加 #1）'),
  ('eva','एव','只、正是','跟在<b>要强调的词</b>后；位置决定意思','vṛkṣe <b>eva</b> phalāni paśyāmi“只在树上”（Ch. 6 #17）'),
  ('iva','इव','像','跟在<b>比较对象</b>后，比较双方同格','bālāḥ <b>iva</b> priyāḥ（Ch. 6 #9）'),
  ('prati','प्रति','朝向（＋宾格）','跟在<b>宾格名词</b>后；修饰这个名词的词放在名词前：nṛpasya gṛhaṃ <b>prati</b>“朝国王的房子”','nagaraṃ <b>prati</b>（Ch. 6 #11）'),
  ('saha','सह','和……一起（＋具格）','跟在<b>具格名词</b>后；修饰语放在名词前：nṛpasya putraiḥ <b>saha</b>。具格单独也能表示“和……一起”，但<b>考试加 saha</b>（老师建议）','mitreṇa <b>saha</b>（Ch. 7 #5）<br><small class="mu">仅作了解（老师邮件里的长例）：<span class="dvi">शूरस्य नृपस्य पापैः पुत्रैः सह</span> śūrasya nṛpasya pāpaiḥ putraiḥ <b>saha</b>，<i>with the brave king’s evil sons</i>。形容词和名词保持一致：śūrasya 配 nṛpasya（阳性属格单数），pāpaiḥ 配 putraiḥ（阳性具格复数）。</small>'),
  ('iti','इति','（引语结束）','跟在<b>引语最后一个词</b>后；模板：“引语” iti ＋ 谁 ＋ 想／知道。iti 不是分号：前面的分句就是后面动词的内容，英文译成 <i>that</i> 从句','vedāt sukhaṃ bhavati <b>iti</b> bālaḥ cintayati（附加 #2）<br>siṃhāḥ aśvān prati dravanti <b>iti</b> bālāḥ paśyanti → <i>The children see that the lions are running towards the horses.</i>（老师邮件例句）')]),
 ('③ 动词前型','它贴在动词前吗？',[
- ('na','न','不','紧贴<b>动词前</b>；也常见 na tu ＋ 动词、na ca ＋ …','… vacanāni <b>na</b> smarati（Ch. 6 #13）'),
+ ('na','न','不','<b>不是后置词</b>，一般放在<b>动词前</b>（Goldman §6.21）；也常见 na tu ＋ 动词、na ca ＋ …','… vacanāni <b>na</b> smarati（Ch. 6 #13）'),
  ('kim（什么）','किम्','什么','作宾语，像宾语一样放在动词前','gṛhe <b>kiṃ</b> karoti（Ch. 6 #2）'),
  ('punar','पुनर्','再次','动词前','aśvān ca <b>punar</b> muñcati（附加 #3）')]),
 ]
@@ -37,7 +37,8 @@ def indsec(W,WI):
     occ=collect(W,WI)
     ITIDET=''
     o=['<h3 id="ind">表 3.3　不变词的位置（期末词汇表全部 15 个） <small>Indeclinables: where they go</small></h3>',
-       '<p class="note"><b>只分三类，每类问一个问题。</b>第二栏是期末词汇表的官方词义（英文逐字照录）；<span class="tag t-off">已掌握</span> 沿用期中标记。例句全部来自复习包；最后一栏是 4 套真题里的逐题位置（点开）：梵译英用原题，英译梵用老师答案；2025 年期末英译梵没有老师答案，不算在内。位置按分句算。</p>',
+       '<p class="note"><b>只分三类，每类问一个问题。</b>第二栏是期末词汇表的官方词义（英文逐字照录）；<span class="tag t-off">已掌握</span> 沿用期中标记。例句全部来自复习包；最后一栏是 4 套真题里的逐题位置（点开）：梵译英用原题，英译梵用老师答案（2025 年期末答案 12-06 发布，已计入）。位置按分句算。</p>',
+        '<h4>后置词和 na 的位置 <span class="tag t-new">12-09 核对</span></h4><div class="wrap"><table><tr><th>词</th><th>规则</th><th>依据</th></tr><tr><td><b>ca、vā</b></td><td>后置：<b>不能放在最前</b>；通常跟在第一个词后面，也可以更靠后（atra <b>ca</b> na viśanti ／ atra na viśanti <b>ca</b>）</td><td>CIS 第 3 章脚注；期中复习讲义 Ex. 4 f)</td></tr><tr><td><b>na</b></td><td><b>不是后置词</b>，一般放在<b>动词前</b></td><td>CIS 第 3 章词汇；Goldman §6.21</td></tr><tr><td><b>tu</b></td><td>也是后置词，<b>跟在所在分句的第一个词后面</b>：<b>na tu</b> gacchati、tatra <b>tu na</b> gacchati 都对</td><td>老师期中考试答案（<i>since tu follows the first word of its clause</i>）；CIS 第 3 章</td></tr></table></div><p><small class="mu">CIS 第 3 章脚注原文：<i>A postposed element may be put behind the first word in a phrase or sense unit, or follow later on, but may not come first.</i> 词汇表里 ca、vā、tu 标了 <i>(postposed)</i>，na 没有标。Goldman §6.21：na <i>is inserted into the clause, normally before the finite verb</i>。</small></p>',
        '<div class="wrap"><table><tr><th>类型</th><th>词 · 官方词义（期末词汇表）</th><th>位置（跟谁）</th><th>复习包例句</th><th>4 套真题（点开）</th><th>读音 · 记法</th></tr>']
     for typ,q,items in ROWS:
         for k,(w,d,zh,pos,ex) in enumerate(items):
